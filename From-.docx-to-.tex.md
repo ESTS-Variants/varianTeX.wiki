@@ -16,4 +16,5 @@ For example:
 pandoc -o martinez.tex V14_Martinez_final.docx
 ```
 
-**NOTE:** Pandoc can't deal with Microsoft's proprietary document format. If the contribution is saved as `.doc`, open it and save it as `.docx` first. 
+### NOTE:
+Pandoc can't deal with Microsoft's proprietary document format. If the contribution is saved as `.doc`, open it and save it as `.docx` first. 
