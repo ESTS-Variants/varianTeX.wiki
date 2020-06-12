@@ -1,5 +1,3 @@
-## Citations
-
 For citations, the Variants LaTeX template uses the [natbib](http://mirror.koddos.net/CTAN/macros/latex/contrib/natbib/natbib.pdf) package. The following describes the most imporant choices we have made within the paradigm of that package.
 
 ### Bibliography
