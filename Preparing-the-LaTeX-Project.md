@@ -1,12 +1,12 @@
-## 1.1. Download VariantX
+## 1. Download VariantX
 
 Download [the latest version of the complete VariantX template](https://github.com/WoutDLN/variantx) from GitHub. In your local copy, feel free to delete the `docs` directory, as well as the `.gitignore` file in the root. These files and folders only serve to host [the VariantX website](https://variantx.woutdillen.be), and will clutter up your project. Compress the folder, and save it as a `.zip` file. 
 
-## 1.2. Upload VariantX to Overleaf
+## 2. Upload VariantX to Overleaf
 
 If you do not have an Overleaf account yet, make one. Once you are logged in, click on `New Project`, and then on `Upload Project`. This is where you upload the `.zip` file you made in the previous step. 
 
-## 1.3. Define Issue Details
+## 3. Define Issue Details
 
 In the `main.tex` file, replace the placeholder issue details to suit your own project: 
 ```
