@@ -36,4 +36,10 @@ Pandoc can't deal with Microsoft's proprietary document format. If the contribut
 4. Reference the file in the `main.tex` document, as detailed above. 
 5. Click on the 'Recompile' button. 
 
-When the LaTeX project is recompiled, check if there are any errors. The bibliography will throw an error at this point, but we can ignore that for now. For other errors, some packages may need to be added to `preamble/packages.tex` (although most of them will hopefully already be included).  
+When the LaTeX project is recompiled, check if there are any errors. The bibliography will throw an error at this point, but we can ignore that for now. For other errors, some packages may need to be added to `preamble/packages.tex` (although most of them will hopefully already be included).
+
+## Unrecognized character errors
+
+Another common error is that some characters are not recognised in the referenced encoding scheme. To declare new, unrecognized characters, add their unicode code in a `\DeclareUnicodeCharacter{45E}{}` line in the `preamble/encoding.tex` file.
+
+
