@@ -72,7 +72,3 @@ into:
 this will treat the first letter as an `S` rather than as a special character. It is probably good practice to replace all diacritic signs in your `.bib` files, but that is a whole lot of work, so I recommend only doing this where it causes issues. 
 
 As the example shows, the special character is replaced by a stripped down version of that letter, preceded by a code for the diacritic, in between curly brackets. For more examples of codes for diacritics, [see this StackOverflow thread](https://tex.stackexchange.com/questions/57743/how-to-write-ä-and-other-umlauts-and-accented-letters-in-bibliography). 
-
-## Lessons Learned
-
-1. Some symbols (incl. `\smile` and `\cup` are considered as mathematical symbols, and should be placed on a line that is surrounded by `$`-signs -- or LaTeX will throw an error. For an example, see **Subacius** in _Variants 15_.
