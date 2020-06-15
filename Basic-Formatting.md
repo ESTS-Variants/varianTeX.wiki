@@ -30,3 +30,7 @@ If any `URL` has an underscore in it, this will cause an error in the _second_ `
 
 ### NOTE: 
 When links are too long, they will keep going beyond the text margin. Also in the second `{$1}`, add whitespace where necessary to break the link in the layout.
+
+## Lessons Learned
+
+1. Some symbols (incl. `\smile` and `\cup` are considered as mathematical symbols, and should be placed on a line that is surrounded by `$`-signs -- or LaTeX will throw an error. For an example, see **Subacius** in _Variants 15_.
