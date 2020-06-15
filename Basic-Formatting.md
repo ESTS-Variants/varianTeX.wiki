@@ -9,11 +9,11 @@ If the author didnt use Heading templates, (sub)section titles will just be trea
 
 All dashes should be `---`. 
 
-**Find:**
-`-- ` 
+> **Find:**
+> `-- ` 
 
-**Replace:** 
-`--- ` 
+> **Replace:** 
+> `--- ` 
 
 **NOTE:** Make sure to include the whitespace at the end of both _Find_ and _Replace_.
 
@@ -23,13 +23,13 @@ Pandoc will automatically transform all URLs into `\url{}` commands. In the comp
 
 If you need URLs to be visualised in the same font as the rest of the text, however, an alternative command to encode them would be `\href{}{}`. This command has two arguments: first to provide the link, then to provide the text that should be linked (i.e.: `\href{link}{text}`). Because you will want to print the URL itself, this effectively means the URL will be recorded twice, once in `{link}`, and once in `{text}`. 
 
-You can replace all occurrences of the `url{}` command into the `\href{}{}` command by using [Regular Expressions](https://en.wikipedia.org/wiki/Regular_expression). Be sure to activate RegEx in the Find/replace prompt (by clicking on the `.*` button), and fill out the following information in the _Find_ and _Replace_ fields.
+You can replace all occurrences of the `url{}` command into the `\href{}{}` command by using [Regular Expressions](https://en.wikipedia.org/wiki/Regular_expression). Be sure to activate RegEx in the Find/replace prompt (by clicking on the `.*` button), and fill out the following information in the _Find_ and _Replace_ fields:
 
-**Find:**
-`\s?\\url{([\w:/.\-\?]*)}\s?`
+> **Find:**
+> `\s?\\url{([\w:/.\-\?]*)}\s?`
 
-**Replace:** 
-`href{$1}{$1}`
+> **Replace:** 
+> `href{}{}`
 
 ### NOTE:
 This method will require some post-editing: 
