@@ -23,6 +23,8 @@ Pandoc will automatically transform all URLs into `\url{}` commands. In the comp
 
 If you need URLs to be visualised in the same font as the rest of the text, however, an alternative command to encode them would be `\href{}{}`. This command has two arguments: first to provide the link, then to provide the text that should be linked (i.e.: `\href{link}{text}`). Because you will want to print the URL itself, this effectively means the URL will be recorded twice, once in `{link}`, and once in `{text}`. 
 
+You can replace all occurrences of the `url{}` command into the `\href{}{}` command by using [Regular Expressions](https://en.wikipedia.org/wiki/Regular_expression). Be sure to activate RegEx in the Find/replace prompt (by clicking on the `.*` button), and fill out the following information in the _Find_ and _Replace_ fields.
+
 **Find:**
 `\s?\\url{([\w:/.\-\?]*)}\s?`
 
@@ -32,11 +34,7 @@ If you need URLs to be visualised in the same font as the rest of the text, howe
 ### NOTE:
 This method will require some post-editing: 
 1. Textboxes that contain links that are too long for them will overflow, leaving the `URL` to continue in (and beyond) the right margin of the page. You can fix this by adding a space in `{text}` where you want the link to break and continue on the next line.
-2.  If the `URL` has any special characters in it (typically: underscores), they need to be escaped in the `{text}` field. To solve this issue, go to the places where Overleaf throws an error, and place an escape character `\` before all special characters in this part of the link. 
-
-### NOTE: 
-When links are too long, they will keep going beyond the text margin. Also in the second `{$1}`, add whitespace where necessary to break the link in the layout.
-
+2.  If the `URL` has any special characters in it (typically: underscores), they need to be escaped in the `{text}` field. To solve this issue, go to the places where Overleaf throws an error, and place an escape character `\` before all special characters in this part of the link.
 ## Lessons Learned
 
 1. Some symbols (incl. `\smile` and `\cup` are considered as mathematical symbols, and should be placed on a line that is surrounded by `$`-signs -- or LaTeX will throw an error. For an example, see **Subacius** in _Variants 15_.
