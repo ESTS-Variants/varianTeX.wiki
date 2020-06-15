@@ -17,7 +17,11 @@ All dashes should be `---`.
 
 **NOTE:** Make sure to include the whitespace at the end of both _Find_ and _Replace_.
 
-## Change all URLs
+## Change all `URL`s
+
+Pandoc will automatically transform all URLs into `\url{}` commands. In the compiled PDF, this will result in a clickable link in a monospaced font. If this font change does not bother you, we recommend you to keep it as such, because it is a quick and easy solution, that also works well with the LaTeX layouting (long links will not overflow their text boxes, but break automatically onto a new line). 
+
+If you need URLs to be visualised in the same font as the rest of the text, however, an alternative command to encode them would be `\href{}{}`. This command has two arguments: first to provide the link, then to provide the text that should be linked (i.e.: `\href{link}{text}`). Because you will want to print the URL itself, this effectively means the URL will be recorded twice, once in `{link}`, and once in `{text}`. 
 
 **Find:**
 `\s?\\url{([\w:/.\-\?]*)}\s?`
@@ -26,7 +30,9 @@ All dashes should be `---`.
 `href{$1}{$1}`
 
 ### NOTE:
-If any `URL` has an underscore in it, this will cause an error in the _second_ `{$1}` after the replace. Go to the places where Overleaf throws an error, and place an escape character `\` before all underscores in this part of the link. 
+This method will require some post-editing: 
+1. Textboxes that contain links that are too long for them will overflow, leaving the `URL` to continue in (and beyond) the right margin of the page. You can fix this by adding a space in `{text}` where you want the link to break and continue on the next line.
+2.  If the `URL` has any special characters in it (typically: underscores), they need to be escaped in the `{text}` field. To solve this issue, go to the places where Overleaf throws an error, and place an escape character `\` before all special characters in this part of the link. 
 
 ### NOTE: 
 When links are too long, they will keep going beyond the text margin. Also in the second `{$1}`, add whitespace where necessary to break the link in the layout.
