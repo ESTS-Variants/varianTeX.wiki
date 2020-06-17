@@ -4,3 +4,4 @@
 3. [Preparing Contributions](https://github.com/WoutDLN/variantx/wiki/Preparing-Contributions)
 4. [Basic Formatting](https://github.com/WoutDLN/variantx/wiki/Basic-Formatting)
 5. [Citations](https://github.com/WoutDLN/variantx/wiki/Citations)
+6. [Variants Citation Style](https://github.com/WoutDLN/variantx/wiki/Variants-BibTex-Style)
