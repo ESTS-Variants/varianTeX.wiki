@@ -17,7 +17,7 @@ All dashes should be `---`.
 
 **NOTE:** Make sure to include the whitespace at the end of both _Find_ and _Replace_.
 
-## Change all `URL`s
+## Change the font of `URL`s (optional)
 
 Pandoc will automatically transform all URLs into `\url{}` commands. In the compiled PDF, this will result in a clickable link in a monospaced font. If this font change does not bother you, we recommend you to keep it as such, because it is a quick and easy solution, that also works well with the LaTeX layouting (long links will not overflow their text boxes, but break automatically onto a new line). 
 
