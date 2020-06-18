@@ -35,6 +35,8 @@ You can replace all occurrences of the `url{}` command into the `\href{}{}` comm
 This method will require some post-editing: 
 1. Textboxes that contain links that are too long for them will overflow, leaving the `URL` to continue in (and beyond) the right margin of the page. You can fix this by adding a space in `{text}` where you want the link to break and continue on the next line.
 2.  If the `URL` has any special characters in it (typically: underscores), they need to be escaped in the `{text}` field. To solve this issue, go to the places where Overleaf throws an error, and place an escape character `\` before all special characters in this part of the link.
+3. Take into account that if you use BibTex, `URL`s will likely still be printed in monospace in your bibliography. To keep the ways URLs are treated uniform, we recommend sticking to `\url{}`. 
+
 ## Lessons Learned
 
 1. Some symbols (incl. `\smile` and `\cup` are considered as mathematical symbols, and should be placed on a line that is surrounded by `$`-signs -- or LaTeX will throw an error. For an example, see **Subacius** in _Variants 15_.
