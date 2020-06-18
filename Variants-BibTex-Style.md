@@ -1,4 +1,8 @@
-When using your own citation style (i.e. not available through `natbib` or another bibliography package), LaTeX requires you to host a `.bst` file in your project. VariantX now also comes with its own citation style file, `variants.bst`. This wiki page explains how that file was made, so that you may design your own if needed.
+# VariantsBib
+
+## Citation Style for Variants, the Journal of the ESTS
+
+When using your own citation style (i.e. not available through `natbib` or another bibliography package), LaTeX requires you to host a `.bst` file in your project. This file logs the process of making such a file.
 
 ### Command Line Interface
 
@@ -255,7 +259,7 @@ Title and punctuation in double quotes:
 \ans=d
 ```
 
-Quote collection and proceedings titles:
+Collection and proceedings titles not in quotes:
 
 ```
 \ans=x
@@ -315,10 +319,10 @@ Journal as vol(num):
 \ans=*
 ```
 
-Volume pagination with colon:
+Volume pagination with comma:
 
 ```
-\ans=*
+\ans=c
 ```
 
 Journal year like others:
@@ -339,10 +343,10 @@ Comma inserted in numbers over 999:
 \ans=c
 ```
 
-Article page numbers only (no pp.):
+Include 'page' in articles:
 
 ```
-\ans=*
+\ans=p
 ```
 
 Pages given mid text:
@@ -381,10 +385,10 @@ Series and volume after booktitle:
 \ans=e
 ```
 
-Comma fter journal:
+Space after journal:
 
 ```
-\ans=*
+\ans=x
 ```
 
 Book title italic:
@@ -501,10 +505,10 @@ No abbreviation of volume, editor, chapter, etc.:
 \ans=*
 ```
 
-Editions as in database:
+Numerical edition numbers:
 
 ```
-\ans=*
+\ans=n
 ```
 
 Full journal names:
@@ -599,18 +603,6 @@ This fixed the issue.
 
 ### URL
 
-#### Change \urlprefix
-
-By default, the `.bst` will precede URLs with the string: "URL". I wanted it to say "Available online at" instead. So I changed: 
-```
-"\providecommand{\urlprefix}{URL }"
-```
-
-into:
-
-```  
-"\providecommand{\urlprefix}{Available online at: }"
-```
 
 #### Add urldate
 
@@ -658,4 +650,16 @@ FUNCTION {format.url}
 }
 ```
 
+#### Change \urlprefix
+
+By default, the `.bst` will precede URLs with the string: "URL". I wanted it to say "Available online at" instead. So I changed: 
+```
+"\providecommand{\urlprefix}{URL }"
+```
+
+into:
+
+```  
+"\providecommand{\urlprefix}{Available from: }"
+```
 
