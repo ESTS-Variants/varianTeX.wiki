@@ -3,7 +3,7 @@ After adding compatible `.tex` files to your LaTeX project, referencing them in 
 
 ## Fix all unrecognized \(sub)sections
 
-If the author didnt use Heading templates, (sub)section titles will just be treated as formatting. They still need to be manually changed into `\section{}`, `\subsection{}`, etc. where appropriate. Don't forget the asterix if sections have no section numbers (e.g. `\section*{TITLE}`. 
+If the author didn't use Heading templates, (sub)section titles will just be treated as formatting. They still need to be manually changed into `\section{}`, `\subsection{}`, etc. where appropriate. Don't forget the asterix if sections have no section numbers (e.g. `\section*{TITLE}`. 
 
 ## Change m-dashes
 
