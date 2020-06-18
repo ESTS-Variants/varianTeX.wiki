@@ -29,7 +29,7 @@ You can replace all occurrences of the `url{}` command into the `\href{}{}` comm
 > `\s?\\url{([\w:/.\-\?]*)}\s?`
 
 > **Replace:** 
-> `href{}{}`
+> href{$1}{$1}
 
 ### NOTE:
 This method will require some post-editing: 
