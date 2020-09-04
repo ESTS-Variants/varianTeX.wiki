@@ -11,7 +11,9 @@ For example, `\bibliography{references/martinez}` will fetch the bibliography (o
 
 **NOTE:** sometimes, however, sources are referenced in the text without a full in-text citation (e.g. only an author's name and/or the year of the publication is referenced in the text. In that case, using `\citeyear{KEY}` or `\citeauthor{KEY}` would respectively print the (linked) YEAR or AUTHOR of a source. For example: 
 
-> In `citeyear{martinez_refining_2019}`, Martinez et al. argued that [...].
+```
+In citeyear{martinez_refining_2019}, Martinez et al. argued that [...].
+```
 
 would produce: 
 
@@ -66,7 +68,8 @@ author = {Šeina, Viktorija},
 ``` 
 into:
 ```
-@article{	author = {{\v S}eina, Viktorija},
+@article{	
+author = {{\v S}eina, Viktorija},
 }
 ``` 
 this will treat the first letter as an `S` rather than as a special character. It is probably good practice to replace all diacritic signs in your `.bib` files, but that is a whole lot of work, so I recommend only doing this where it causes issues. 
