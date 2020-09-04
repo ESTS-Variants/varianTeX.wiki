@@ -11,7 +11,7 @@ For example, `\bibliography{references/martinez}` will fetch the bibliography (o
 
 **NOTE:** sometimes, however, sources are referenced in the text without a full in-text citation (e.g. only an author's name and/or the year of the publication is referenced in the text. In that case, using `\citeyear{KEY}` or `\citeauthor{KEY}` would respectively print the (linked) YEAR or AUTHOR of a source. For example: 
 
-> In `citeyear{martinez_refining_2019`, Martinez et al. argued that [...].
+> In `citeyear{martinez_refining_2019}`, Martinez et al. argued that [...].
 
 would produce: 
 
