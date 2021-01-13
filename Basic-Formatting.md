@@ -38,7 +38,7 @@ Since figures and tables are special environments inside your document environme
 \renewcommand*{\thefootnote}{\arabic{footnote}} 
 ```
 
-Here, the first `\renewcommand{} switches the footnote mark to symbols, the second one reverts it back to numbers.
+Here, the first `\renewcommand{}` switches the footnote mark to symbols, the second one reverts it back to numbers.
 
 ## Change the font of `URL`s (optional)
 
