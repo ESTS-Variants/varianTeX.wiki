@@ -27,14 +27,15 @@ Since figures and tables are special environments inside your document environme
 \begin{table}[h!]
 \begin{tabular}{c|c|c}
 
-1a & 1b & 1c \\
+1a & 1b & 1c\footnotemark[1] \\
 \midrule
-2a & 2b & 2c\footnotemark[1] \\
+2a & 2b & 2c\footnotemark[2] \\
   
 \end{tabular}
 \end{table}
 
-\footnotetext[1]{a footnote to cell 2c}
+\footnotetext[1]{a footnote to cell 1c}
+\footnotetext[2]{a footnote to cell 2c}
 \renewcommand*{\thefootnote}{\arabic{footnote}} 
 ```
 
