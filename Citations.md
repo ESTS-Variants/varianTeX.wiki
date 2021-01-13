@@ -37,6 +37,29 @@ The Multi-Line quotation.
 \end{quote}
 ```
 
+### Block Quotes as Figures
+
+Sometimes you want to treat a block quote like a figure. For example when you want to prevent it from spilling over to the next page, and/or when you want to be able to give it a \caption{}. A use case here would be, for example, when you're quoting an entire poem. In those cases, you can just wrap a \begin{figure} and \end{figure} around your quote:
+
+```
+\begin{figure}
+\begin{quote}
+
+The Poem.
+
+\begin{flushright}
+\citep[PAGENR]{KEY}
+\end{flushright}
+
+\end{quote}
+\caption
+\end{figure}
+```
+
+This will preserve all of the regular block quote formatting, while preventing the quote from breaking up and bleeding into the next page. 
+
+#### Note: 
+You should be aware, however, this approach may bring up new issues with any footnotes you might want to attach to your quote. For more information on how to deal with footnotes inside a figure or table, check out the guidelines for [Basic Formatting](https://github.com/WoutDLN/varianTeX/wiki/Basic-Formatting).
 
 ### Regular In-Text Citations
 
