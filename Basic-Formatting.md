@@ -17,6 +17,29 @@ All dashes should be `---`.
 
 **NOTE:** Make sure to include the whitespace at the end of both _Find_ and _Replace_.
 
+## Footnotes inside figures or tables
+
+Since figures and tables are special environments inside your document environment, they are notoriously difficult to add footnotes to. We found that the most elegant solution to this issue, is to separate the footnote text from the footnote marker (placing the latter *outside* of the table or figure environment), and to temporarily switch to symbols as footnote markers -- to make sure you don't interfere with the numbering of all the regular footnotes. In practice, applied to a table, this solution looks as follows:
+
+```
+\renewcommand*{\thefootnote}{\fnsymbol{footnote}}
+
+\begin{table}[h!]
+\begin{tabular}{c|c|c}
+
+1a & 1b & 1c \\
+\midrule
+2a & 2b & 2c\footnotemark[1] \\
+  
+\end{tabular}
+\end{table}
+
+\footnotetext[1]{a footnote to cell 2c}
+\renewcommand*{\thefootnote}{\arabic{footnote}} 
+```
+
+Here, the first `\renewcommand{} switches the footnote mark to symbols, the second one reverts it back to numbers.
+
 ## Change the font of `URL`s (optional)
 
 Pandoc will automatically transform all URLs into `\url{}` commands. In the compiled PDF, this will result in a clickable link in a monospaced font. If this font change does not bother you, we recommend you to keep it as such, because it is a quick and easy solution, that also works well with the LaTeX layouting (long links will not overflow their text boxes, but break automatically onto a new line). 
