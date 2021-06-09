@@ -77,10 +77,10 @@ When we want to reference a page range, rather than a single page, we can use a 
 \citep[see][42--43]{martinez_refining_2019}. 
 ```
 
-Of course, you can use single dashes too, according to your own preference. The most important thing here is to be consistent. To check if everyone has encoded these range markers in the same way, you can use the following RegEx expression to find all occurrences of ranged in-text references: 
+Of course, you can use single dashes too, according to your own preferences: the most important thing will be to choose one method and be consistent throughout your publication. To double-check that everyone has encoded these range markers in the same way, you can use the following RegEx expression to find all occurrences of ranged in-text references: 
 
 ```
-cite.*\[.*-[0-9]
+cite.*-[0-9]
 ```
  
 ### In-Text Citations without Parentheses
