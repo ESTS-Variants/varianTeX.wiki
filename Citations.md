@@ -70,6 +70,18 @@ For example (given a matching BibTeX key pair), `\citep[see][42]{martinez_refini
 > (see Martinez et al. 2019, 42)
 
 In this command, the two arguments in between [square brackets] are optional. 
+
+When we want to reference a page range, rather than a single page, we can use a dash to do so. _Variants_ uses an `m-dash' to span the page range, which could for example look like this: 
+
+```
+\citep[see][42--43]{martinez_refining_2019}. 
+```
+
+Of course, you can use single dashes too, according to your own preference. The most important thing here is to be consistent. To check if everyone has encoded these range markers in the same way, you can use the following RegEx expression to find all occurrences of ranged in-text references: 
+
+```
+cite.*\[.*-[0-9]
+```
  
 ### In-Text Citations without Parentheses
 
