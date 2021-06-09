@@ -74,7 +74,7 @@ In this command, the two arguments in between [square brackets] are optional.
 When we want to reference a page range, rather than a single page, we can use a dash to do so. _Variants_ uses an `m-dash' to span the page range, which could for example look like this: 
 
 ```
-\citep[see][42--43]{martinez_refining_2019}. 
+\citep[20--22]{zeller_record_1995
 ```
 
 Of course, you can use single dashes too, according to your own preferences: the most important thing will be to choose one method and be consistent throughout your publication. To double-check that everyone has encoded these range markers in the same way, you can use the following RegEx expression to find all occurrences of ranged in-text references: 
