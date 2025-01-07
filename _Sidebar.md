@@ -6,3 +6,4 @@
 5. [Citations](https://github.com/WoutDLN/variantx/wiki/Citations)
 6. [Variants Citation Style](https://github.com/WoutDLN/variantx/wiki/Variants-BibTex-Style)
 7. [From LaTeX (back) to Word](https://github.com/WoutDLN/variantx/wiki/Convert-your-LaTex-(back)-to-Word-Files)
+8. [Styling the Word Files for Publication](https://github.com/ESTS-Variants/varianTeX/wiki/Styling-the-Word-Files-for-Publication)
