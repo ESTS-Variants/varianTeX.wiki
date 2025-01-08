@@ -1,6 +1,6 @@
 ## 1. Download `varianTeX`
 
-Download [the latest version of the complete `varianTeX` template](https://github.com/ESTS-Variants/varianTeX) from GitHub. In your local copy, feel free to delete the `docs` directory, as well as the `.gitignore` file in the root. These files and folders only serve to host [the varianTeX website](https://variantx.woutdillen.be), and will clutter up your project. Compress the folder, and save it as a `.zip` file. 
+Download [the latest version of the complete `varianTeX` template](https://github.com/ESTS-Variants/varianTeX) from GitHub. In your local copy, feel free to delete the `docs` directory, as well as the `.gitignore` file in the root. These files and folders only serve to host [the varianTeX website](https://variantx.woutdillen.be), and will clutter your project. Compress the folder, and save it as a `.zip` file. 
 
 ## 2. Upload varianTeX to Overleaf
 
