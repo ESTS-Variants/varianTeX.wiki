@@ -8,7 +8,7 @@ If you do not have an Overleaf account yet, make one. Once you are logged in, cl
 
 ## 3. Define Issue Details
 
-In the `main.tex` file, replace the placeholder issue details to suit your own project: 
+[In the `main.tex` file](https://github.com/ESTS-Variants/varianTeX/blob/e61e4aa357061fb71986c14f05a5cc21770917d2/main.tex#L7-L20), replace the placeholder issue details to suit your own project: 
 ```
 % define issue details
 \newcommand\thejournal{My Journal}
