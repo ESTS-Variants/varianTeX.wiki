@@ -1,6 +1,12 @@
-# VariantsBib
+## [ARCHIVED]
+This information is no longer relevant, since we stopped using a `.bst` file in [varianTeX v2.0.0](https://github.com/ESTS-Variants/varianTeX/releases/tag/v2.0.0), when we switched from BibTeX to BibLaTeX (as justified in [Issue 3](https://github.com/ESTS-Variants/varianTeX/issues/3)). 
 
-## Citation Style for Variants, the Journal of the ESTS
+Therefore, the following information is no longer linked in our Wiki Table of Contents. We keep it here for archival purposes only, in case someone finds a use for it.
+
+
+***
+
+## VariantsBib. Citation Style for Variants, the Journal of the ESTS
 
 When using your own citation style (i.e. not available through `natbib` or another bibliography package), LaTeX requires you to host a `.bst` file in your project. This file logs the process of making such a file.
 
