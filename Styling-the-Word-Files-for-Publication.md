@@ -6,7 +6,7 @@ Lodel provides documentation for this, that will form the basis of our walk thro
 - A general [Styling Guide](https://objs-en.hypotheses.org/603)
 - A guide to [Styling metadata](https://objs-en.hypotheses.org/194)
 - A guide to [Styling a text](https://objs-en.hypotheses.org/457)
-- A specific guide to the[Styling of reviews](https://objs-en.hypotheses.org/494)
+- A specific guide to the [Styling of reviews](https://objs-en.hypotheses.org/494)
 
 The description below will advance through the steps found across those pages that are relevant for our workflow, and adding some missing information here and there.
 
