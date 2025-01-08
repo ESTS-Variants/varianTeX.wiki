@@ -1,3 +1,12 @@
+## [ARCHIVED]
+This information is no longer relevant, since we stopped using a `.bst` file in [varianTeX v2.0.0](https://github.com/ESTS-Variants/varianTeX/releases/tag/v2.0.0), when we switched from BibTeX to BibLaTeX (as justified in [Issue 3](https://github.com/ESTS-Variants/varianTeX/issues/3)). 
+
+Therefore, the following information is no longer linked in our Wiki Table of Contents. We keep it here for archival purposes only, in case someone finds a use for it.
+
+
+***
+
+
 For citations, the Variants LaTeX template uses the [natbib](http://mirror.koddos.net/CTAN/macros/latex/contrib/natbib/natbib.pdf) package. The following describes the most imporant choices we have made within the paradigm of that package.
 
 ### Bibliography
