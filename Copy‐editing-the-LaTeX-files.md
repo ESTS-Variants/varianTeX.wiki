@@ -5,17 +5,19 @@ After adding compatible `.tex` files to your LaTeX project, referencing them in 
 
 If the author didn't use Heading templates, (sub)section titles will just be treated as formatting. They still need to be manually changed into `\section{}`, `\subsection{}`, etc. where appropriate. Don't forget the asterix if sections have no section numbers (e.g. `\section*{TITLE}`. 
 
-## Change m-dashes
+## Change em-dashes
 
-All dashes should be `---`. 
+When authors want to use dashes to break up their sentences, use a single em-dash character (`—`), surrounded by spaces. Do not use double or triple dashes — be they hyphens (`-`) or en-dashes (`–`). Combinations of these may look the same in different fonts (and it will be difficult to distinguish them here, on GitHub), but they behave differently in PDF compilation, pandoc conversion, and HTML representation. (Note that we currently have no correct examples in our LaTeX repositories, because the issue was only discovered at a very late stage in the production pipeline of V17-18, and needed to be fixed in the styled Word files instead). 
 
-**Find:**
-`-- ` 
+For example, format the text as follows:
 
-**Replace:** 
-`--- ` 
+`I want to explore the possibilities — and limitations — of collective genetic critical projects here.`
+(corrected version of a phrase in [Wiens 2024](https://github.com/ESTS-Variants/variants_17-18/blob/7048c1385451fbd200dbf2afaa9babe779ee874b/essays/wiens.tex))
 
-**NOTE:** Make sure to include the whitespace at the end of both _Find_ and _Replace_.
+To type an em-dash:
+- on MacOS, press: `Option`+`Shift`+`-`
+- on Windows, use an [Alt Code](https://en.wikipedia.org/wiki/Alt_code): `Alt`+`0151`
+
 
 ## Footnotes inside figures or tables
 
@@ -41,25 +43,6 @@ Since figures and tables are special environments inside your document environme
 
 Here, the first `\renewcommand{}` switches the footnote mark to symbols, the second one reverts it back to numbers.
 
-## Change the font of `URL`s (optional)
-
-Pandoc will automatically transform all URLs into `\url{}` commands. In the compiled PDF, this will result in a clickable link in a monospaced font. If this font change does not bother you, we recommend you to keep it as such, because it is a quick and easy solution, that also works well with the LaTeX layouting (long links will not overflow their text boxes, but break automatically onto a new line). 
-
-If you need URLs to be visualised in the same font as the rest of the text, however, an alternative command to encode them would be `\href{}{}`. This command has two arguments: first to provide the link, then to provide the text that should be linked (i.e.: `\href{link}{text}`). Because you will want to print the URL itself, this effectively means the URL will be recorded twice, once in `{link}`, and once in `{text}`. 
-
-You can replace all occurrences of the `url{}` command into the `\href{}{}` command by using [Regular Expressions](https://en.wikipedia.org/wiki/Regular_expression). Be sure to activate RegEx in the Find/replace prompt (by clicking on the `.*` button), and fill out the following information in the _Find_ and _Replace_ fields:
-
-**Find:**
-`\s?\\url{([\w:/.\-\?]*)}\s?`
-
-**Replace:** 
-`href{$1}{$1}`
-
-### NOTE:
-This method will require some post-editing: 
-1. Textboxes that contain links that are too long for them will overflow, leaving the `URL` to continue in (and beyond) the right margin of the page. You can fix this by adding a space in `{text}` where you want the link to break and continue on the next line.
-2.  If the `URL` has any special characters in it (typically: underscores), they need to be escaped in the `{text}` field. To solve this issue, go to the places where Overleaf throws an error, and place an escape character `\` before all special characters in this part of the link.
-3. Take into account that if you use BibTex, `URL`s will likely still be printed in monospace in your bibliography. To keep the ways URLs are treated uniform, we recommend sticking to `\url{}`. 
 
 ## Lessons Learned
 
