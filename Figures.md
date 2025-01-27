@@ -29,6 +29,8 @@ As the example shows, we add the  `\caption{}` below the loaded image file (`\in
 By default, the [CC-BY](https://creativecommons.org/licenses/by/4.0/deed.en) license we publish our essays under only pertains to the published text, not to the images reproduced in them. This is because the copyright of images usually doesn't belong to the authors, and are instead reproduced with permission of (third-party) copyright owners. This means that they have their own copyright licenses attached to them. That is why, in the HTML version, we need to add a copyright statement to each of the images; without it, their default license is 'All rights reserved'. We should probably look into doing something similar with the PDF version.
 
 #### Label
+As the example shows, the `\label{}` should come below the `\caption{}`. Doing so can fix some issues in some cases. We have a convention where we start labels with the type of item we're labelling (here, a 'figure', so `fig:`, and then either use the author's name and a number, or a quick description of the image.
+
 #### Frame
 As the example shows, we usually add a frame (`1px solid black`) around images. To automatically `\frame{}` all images in a `.tex` file:
 
