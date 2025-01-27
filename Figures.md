@@ -1,0 +1,1 @@
+information specifically about how to deal with figures
