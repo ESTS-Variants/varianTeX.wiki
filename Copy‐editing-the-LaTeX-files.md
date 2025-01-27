@@ -19,31 +19,6 @@ To type an em-dash:
 - on Windows, use an [Alt Code](https://en.wikipedia.org/wiki/Alt_code): `Alt`+`0151`
 
 
-## Footnotes inside figures or tables
-
-Since figures and tables are special environments inside your document environment, they are notoriously difficult to add footnotes to. We found that the most elegant solution to this issue, is to separate the footnote text from the footnote marker (placing the latter *outside* of the table or figure environment), and to temporarily switch to symbols as footnote markers -- to make sure you don't interfere with the numbering of all the regular footnotes. In practice, applied to a table, this solution looks as follows:
-
-```
-\renewcommand*{\thefootnote}{\fnsymbol{footnote}}
-
-\begin{table}[h!]
-\begin{tabular}{c|c|c}
-
-1a & 1b & 1c\footnotemark[1] \\
-\midrule
-2a & 2b & 2c\footnotemark[2] \\
-  
-\end{tabular}
-\end{table}
-
-\footnotetext[1]{a footnote to cell 1c}
-\footnotetext[2]{a footnote to cell 2c}
-\renewcommand*{\thefootnote}{\arabic{footnote}} 
-```
-
-Here, the first `\renewcommand{}` switches the footnote mark to symbols, the second one reverts it back to numbers.
-
-
 ## Lessons Learned
 
 1. Some symbols (incl. `\smile` and `\cup` are considered as mathematical symbols, and should be placed on a line that is surrounded by `$`-signs -- or LaTeX will throw an error. For an example, see **Subacius** in _Variants 15_.
