@@ -1,18 +1,46 @@
 > Work in Process: information specifically about how to deal with figures
 
-## GENERAL EXAMPLE OF HOW TO CODE A FIGURE
+## Figures: Straightforward cases
 
+To add figures to essays, we follow the standard procedure of using the `\begin{figure}` environment, [as explained in the Overleaf documentation](https://www.overleaf.com/learn/latex/Inserting_Images#Positioning). A simple example of an image in one of our essays can be found in [Italia 2024](https://github.com/ESTS-Variants/variants_17-18/blob/7048c1385451fbd200dbf2afaa9babe779ee874b/essays/italia.tex#L209-L216): 
 
-### Note: Framing images
+```
+\begin{figure}[H]
+    \centering
+    \frame{\includegraphics[width=\textwidth]{media/italia1.png}}    
+    \caption{First page of the manuscript of \emph{Eros e Priapo} (\emph{Eros
+and Priapus}), original version (Archivio Liberati in Villafranca di
+Verona), c. 65.}
+    \label{fig:italia1}
+\end{figure}
+```
 
-Automatically `\frame{}` all images:
-**Find:** `\\includegraphics(.*)`
-**Replace:** `\\frame{\includegraphics$1}`
+### Notes
+#### Positioning
+Here, `[H]` tells the compiler where to position the image. `h` stands for 'here, approximately', and when used as a capital (`H`) it means 'here, _exactly_' (LaTeX's internal layouting sensibilities be damned). Other options are `t` for the 'top' of the page, `b` for the 'bottom', and `p` puts the image on a separate 'page'. 
 
-### Note: References
+#### Image uploading
+For this to work, the LaTeX project obviously needs to include the image. As the example shows, we collect all images in a folder called `media`. If the image doesn't load, be sure to check the path, and the extension! Some contributions include combinations of `.jpeg`, `.jpg`, and/or `.png` images.
 
-When using parenthetical references, abbreviate ‘Figure’ to ‘Fig.’:
-> `(see Fig. \ref{fig:id})`
+#### Caption
+As the example shows, we add the  `\caption{}` below the loaded image file (`\includegraphics{}`), this makes sure the caption also appears below the image in the compiled PDF. 
+
+#### Copyright statement 
+By default, the [CC-BY](https://creativecommons.org/licenses/by/4.0/deed.en) license we publish our essays under only pertains to the published text, not to the images reproduced in them. This is because the copyright of images usually doesn't belong to the authors, and are instead reproduced with permission of (third-party) copyright owners. This means that they have their own copyright licenses attached to them. That is why, in the HTML version, we need to add a copyright statement to each of the images; without it, their default license is 'All rights reserved'. We should probably look into doing something similar with the PDF version.
+
+#### Label
+#### Frame
+As the example shows, we usually add a frame (`1px solid black`) around images. To automatically `\frame{}` all images in a `.tex` file:
+
+* Find: `\\includegraphics(.*)`
+* Replace: `\\frame{\includegraphics$1}`
+
+#### References to and from images
+
+In the text, when using parenthetical references, abbreviate ‘Figure’ to ‘Fig.’:
+```
+(see Fig. \ref{fig:id})
+```
 
 When mentioning a figure in text, write the word in full:
 > `As Figure \ref{fig:id} clearly demonstrates, […].`
