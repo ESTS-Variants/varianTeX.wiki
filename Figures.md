@@ -39,14 +39,14 @@ As the example shows, we usually add a frame (`1px solid black`) around images. 
 
 #### References to and from images
 
-In the text, when using parenthetical references, abbreviate ‘Figure’ to ‘Fig.’:
+In the text, when using parenthetical references, abbreviate ‘Figure’ to ‘Fig.’ (as [here in Italia 2024](https://github.com/ESTS-Variants/variants_17-18/blob/7048c1385451fbd200dbf2afaa9babe779ee874b/essays/italia.tex#L423)):
 ```
-(see Fig. \ref{fig:id})
+(Fig. \ref{fig:italia3})
 ```
 
-When mentioning a figure in text, write the word in full (as [here in Italia 2024](https://github.com/ESTS-Variants/variants_17-18/blob/7048c1385451fbd200dbf2afaa9babe779ee874b/essays/italia.tex#L204C34-L204C64)):
+When mentioning a figure in text, write the word in full (as [here in Italia 2024](https://github.com/ESTS-Variants/variants_17-18/blob/7048c1385451fbd200dbf2afaa9babe779ee874b/essays/italia.tex#L780)):
 ```
-(see Figure \ref{fig:italia1})
+The example in Figure \ref{fig:italia9a}, c. 223r, (``insegnamento'' [teaching] / ``trattamento'' [treatment]), is an example of an \emph{adiaphora} variant.
 ```
 
 ## Footnotes inside figures or tables
