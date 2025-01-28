@@ -44,8 +44,11 @@ In the text, when using parenthetical references, abbreviate ‘Figure’ to ‘
 (see Fig. \ref{fig:id})
 ```
 
-When mentioning a figure in text, write the word in full:
-> `As Figure \ref{fig:id} clearly demonstrates, […].`
+When mentioning a figure in text, write the word in full (as [here in Italia 2024](https://github.com/ESTS-Variants/variants_17-18/blob/7048c1385451fbd200dbf2afaa9babe779ee874b/essays/italia.tex#L204C34-L204C64)):
+```
+(see Figure \ref{fig:italia1})
+```
+
 ## Footnotes inside figures or tables
 
 Since figures and tables are special environments inside your document environment, they are notoriously difficult to add footnotes to. We found that the most elegant solution to this issue, is to separate the footnote text from the footnote marker (placing the latter *outside* of the table or figure environment), and to temporarily switch to symbols as footnote markers -- to make sure you don't interfere with the numbering of all the regular footnotes. In practice, applied to a table, this solution looks as follows:
