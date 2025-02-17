@@ -23,5 +23,9 @@ If you do not have an Overleaf account yet, make one. Once you are logged in, cl
 \newcommand\thewebsite{https://my.journal.org}
 ```
 
-### NOTE:
-Do not delete commands you do not use, leave them empty instead. E.g. if you do not designate a season, use `\newcommand\theseason{}`. This will prevent LaTeX from throwing errors anywhere this command is used. If you use different titles for your journal's editors, you can change those in `front/titlepage.tex` (lines 7 and 8) and `front/editorialboard.tex` (lines 9 and 12). You can also add more editors and list editorial board members in those files. 
+> [!CAUTION]
+>Do not delete commands you do not use, leave them empty instead. 
+> E.g. if you do not designate a season, use `\newcommand\theseason{}`. 
+> This will prevent LaTeX from throwing errors anywhere this command is used. 
+> If you use different titles for your journal's editors, you can change those in `front/titlepage.tex` (lines 7 and 8) and `front/editorialboard.tex` (lines 9 and 12). 
+> You can also add more editors and list editorial board members in those files. 
