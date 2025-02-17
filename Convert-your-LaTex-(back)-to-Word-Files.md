@@ -79,7 +79,8 @@ To do this automatically, you can use the following RegEx:
 **Find:** `\\frame\{\\inc(.*)\}\}`
 **Replace:** `\\inc$1}`
 
-You’ll want to use **Replace**, rather than **Replace All**, just to make sure you are finding the right lines of LaTeX.
+> [!TIP]
+> You’ll want to use **Replace**, rather than **Replace All**, just to make sure you are finding the right lines of LaTeX.
 
 ### 1.5 Get rid of `\begin{minipage}` inside `\begin{figure}`
 Sometimes, a `\begin{figure}` environment contains one or more `\begin{minipage}` environment(s), for example to keep subfigures in place for the PDF layout. Sadly, `pandoc` does not fully grasp what’s going on here, and so we have to convert what was one `figure` with several `minipage`s into several figures. Otherwise, `pandoc` will produce faulty image captions, and won’t be able to properly convert the figure numbers.  
@@ -118,11 +119,13 @@ Needs to be turned into something like this:
 \end{figure}
 ```
 
-The easiest way to do this is to **Find** all occurrences of `minipage`, and then (for all relevant cases, i.e., when they are inside a `figure` environment) delete the first `\begin{minipage}` and last `\end{minipage}` and switch all `{minipage}` to `{figure}` in between (also deleting all the options for `minipage`, and the `\hfill` while you’re at it). 
+> [!TIP]
+> The easiest way to do this is to **Find** all occurrences of `minipage`, and then (for all relevant cases, i.e., when they are inside a `figure` environment) delete the first `\begin{minipage}` and last `\end{minipage}` and switch all `{minipage}` to `{figure}` in between (also deleting all the options for `minipage`, and the `\hfill` while you’re at it). 
 
 When you’re done, do a **Find** for `[b]` to see if you forgot to take out any of the `minipage` options (which will prevent captions from displaying properly).
 
-Don’t try to automate this, because some occurrences of `minipage` outside of `figure` environments don’t cause any issues. 
+> [!CAUTION]
+> Don’t try to automate this, because some occurrences of `minipage` outside of `figure` environments don’t cause any issues. 
 
 When doing this manually, you may sometimes produce a typo while trying to type `figure` (quickly; over and over again). `pandoc` will alert you to this by saying that the document ended unexpectedly (which will stop it from completing the transformation). Have a close look at the error message: it will probably show you your typo, which you can then use to **Find** it and correct it. For example you may receive an error message like: 
 
@@ -223,7 +226,9 @@ Should become:
 \end{figure}
 ```
 
-The easiest way to do this is to delete the letters `text` from `\footnotetext{My footnote.}`, to turn it into `\footnote{My footnote.}`, and then copy-paste that line onto the corresponding `\protect\footnotemark` to replace it. 
+> [!TIP]
+> The easiest way to do this is to delete the letters `text` from `\footnotetext{My footnote.}`, to turn it into `\footnote{My footnote.}`, and then copy-paste that line onto the corresponding `\protect\footnotemark` to replace it.
+ 
 ## Step 2: execute the transformation command
 
 Now, we should be ready to use `pandoc` to transform the `.tex` file into a `.docx` file. In the command line, `cd` into the root of your LaTeX folder, that now contains the adapted `.tex` files, and enter the following command (exchanging `martinez` with the name of the relevant document):
