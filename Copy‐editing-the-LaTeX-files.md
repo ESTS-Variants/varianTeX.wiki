@@ -3,7 +3,7 @@ After adding compatible `.tex` files to your LaTeX project, referencing them in 
 
 ## Fix all unrecognized \(sub)sections
 
-If the author didn't use Heading templates, (sub)section titles will just be treated as formatting. They still need to be manually changed into `\section{}`, `\subsection{}`, etc. where appropriate. Don't forget the asterix if sections have no section numbers (e.g. `\section*{TITLE}`. 
+If the author didn't use Heading templates, (sub)section titles will just be treated as formatting. They still need to be manually changed into `\section{}`, `\subsection{}`, etc. where appropriate. Don't forget the asterix if sections have no section numbers (e.g. `\section*{TITLE}`). 
 
 ## Change em-dashes
 
@@ -21,4 +21,15 @@ To type an em-dash:
 
 ## Lessons Learned
 
-1. Some symbols (incl. `\smile` and `\cup` are considered as mathematical symbols, and should be placed on a line that is surrounded by `$`-signs -- or LaTeX will throw an error. For an example, see **Subacius** in _Variants 15_.
+1. Some symbols (incl. `\smile` and `\cup` are considered as mathematical symbols, and should be placed on a line that is surrounded by `$`-signs -- or LaTeX will throw an error. For an example, see [**Subacius** in _Variants 15_](https://github.com/ESTS-Variants/variants_15-16/blob/306c23539f61aad9396f29dc5a5ba43e6ff2060c/essays/subacius.tex#L217-L225): 
+```
+\begin{center}
+$\cup - \cup - \cup \| \cup - \cup - \cup$
+
+$\cup - \cup - \cup \| \cup - \cup - \cup$
+
+$\cup - \cup - \cup \| \cup - \cup - \cup$
+
+$\cup - \cup - \cup \| \cup - \cup - \cup$
+\end{center}
+```
