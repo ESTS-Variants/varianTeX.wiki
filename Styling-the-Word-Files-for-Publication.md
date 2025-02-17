@@ -33,7 +33,10 @@ It can be handy to now visualise the `Styles Pane`, so you have an overview of t
 
 Also useful at this point is to visualise the formatting marks in Word, so you know there’s no hidden marks you aren’t aware of, such as section breaks, page breaks, line breaks etc. It will also visualise the difference between regular spaces (as: `•`) and non-breakable spaces (as: `°`), which you may need in step 2.2  below. On my Mac the shortcut to visualise the formatting in Word was `Cmd+8`. If that does not work for you, consult the internet.
 
-**!! Important**: Step 1.4.4 is currently not mentioned in the Lodel documentation. Not having ticked this checkmark, some styles I tried to apply (e.g. `Title`) were not changing the look of the text fields, while others (e.g. `Author Description`) threw an error and asked me to debug. After ticking the box, everything worked fine.
+> [!WARNING]
+> Step 1.4.4 is currently not mentioned in the Lodel documentation. 
+Not having ticked this checkmark, some styles I tried to apply (e.g. `Title`) were not changing the look of the text fields, while others (e.g. `Author Description`) threw an error and asked me to debug. 
+After ticking the box, everything worked fine.
 
 ## Step 2: Add and style the metadata
 ### 2.1 Title [REQUIRED]
@@ -45,16 +48,23 @@ Select the title. Then, in the ribbon, go to `LodelStyles > Dublin Core Metadata
 In our journal, all authors always have author descriptions (short bios). This means that we need to split them up, rather than list all authors in a single metadata line.
 
 For each author:
-1. Start a new line, with just the author name, following the `Firstname Lastname` format.
-   1. **!! important** If your author has a first or last name that consists of multiple space-separated parts, make sure that those parts are **not separated by regular spaces** (`•`), but as **unbreakable spaces** (`°`). So, for example: a person called `Firstname La St. Name` where `Firstname` is their first name, and `La St. Name` is their last name should (with formatting marks turned on) be visualised as `Firstname•La°St.°Name`). 
+1. Start a new line, with just the author name, following the `Firstname Lastname` format. 
 2. Select the author’s name, and in the ribbon, go to `Lodelstyles > Dublin Core Metadata` and select `Author`.
 3. Start a new line, where you complete the author’s short bio.
 4. Select the short bio, and in the ribbon go to `Lodelstyles > Dublin Core Metadata` and select `Author Description`.
 5. Repeat steps 1-4 until there are no authors left.
 
-**Note** that  the Mac (as well as on Windows), the keyboard shortcut to add and non-breakable space (visualised as a light `°`) would be `Alt+Shift+SPACE`. 
+> [!IMPORTANT]
+> If your author has a first or last name that consists of multiple space-separated parts, make sure that those parts are **not separated by regular spaces** (`•`), but as **unbreakable spaces** (`°`). 
+So, for example: a person called `Firstname La St. Name` where `Firstname` is their first name, and `La St. Name` is their last name should (with formatting marks turned on) be visualised as `Firstname•La°St.°Name`).
 
-**Also note** that the non-breakable space is different from the so-called  ‘degree symbol’, which is produced by typing `Alt+Shift+8` (on my Mac). Both symbols look pretty much the same, but you can distinguish a non-breakable space from the degree symbol because the former will be visualised in a lighter colour (same as the paragraph symbol, space symbol etc. with formatting symbols turned on), while the degree symbol will be rendered in the default font colour (usually black). A non-breakable space sign will also disappear when you stop visualising formatting marks, while the degree symbol will remain.
+> [!TIP]
+> Both on a Mac and Windows computer, the keyboard shortcut to add and non-breakable space (visualised as a light `°`) would be `Alt+Shift+SPACE`. 
+
+> [!IMPORTANT]
+> The non-breakable space is different from the so-called  ‘degree symbol’, which is produced by typing `Alt+Shift+8` (on my Mac). 
+Both symbols look pretty much the same, but you can distinguish a non-breakable space from the degree symbol because the former will be visualised in a lighter colour (same as the paragraph symbol, space symbol etc. with formatting symbols turned on), while the degree symbol will be rendered in the default font colour (usually black). 
+A non-breakable space sign will also disappear when you stop visualising formatting marks, while the degree symbol will remain.
 
 #### Generating author descriptions from the `.tex` 
 In our journal, we have a separate `back/authors.tex` file where we store author descriptions. In the print/PDF version of our journal, those are printed at the back of the volume. 
@@ -76,7 +86,9 @@ If you want to use that file to generate your author descriptions from this file
 
 4. In the terminal (`cd`’d to the journal folder), enter `pandoc authors.tex -o authors.docx`
 
-**Tip:** our author descriptions are formatted in such a way that they start with the name, surrounded by a `\paragraph{}` command. You may want to remove this before using `pandoc`, or use the `Clear Formatting` option on the name in the `Styles Pane` afterwards.
+> [!TIP]
+> Our author descriptions are formatted in such a way that they start with the name, surrounded by a `\paragraph{}` command. 
+You may want to remove this before using `pandoc`, or use the `Clear Formatting` option on the name in the `Styles Pane` afterwards.
 
 ### 2.3 Language [REQUIRED]
 On a next line, use the `ISO 639-1` standard abbreviation for the (main) language in which the contribution is written. For example: `en` for essays written in English (the only main language permitted in *Variants*). 
@@ -94,9 +106,11 @@ When you do have an abstract:
 4. In the `Styles Pane`, select `All styles` for the `List` option.
 5. Find the `Abstract` style, and apply it
 
-**Note** that the `Abstract` style is not found in the usual place (anywhere under the `LodelStyles` ribbon tab).
+> [!NOTE]
+> The `Abstract` style is not found in the usual place (anywhere under the `LodelStyles` ribbon tab).
 
-**Also note** that if your abstract starts with the word `Abstract:` (or something similar), this should also be removed.
+> [!IMPORTANT]
+> If your abstract starts with the word `Abstract:` (or something similar), this should also be removed.
 
 ### 2.5 Keywords [OPTIONAL]
 Our goal is to develop a controlled vocabulary for keywords, to improve their functionality of linking content on our journal website. In the meantime, authors may have provided keywords of their own, or you may find relevant keywords for the contribution (e.g. [in our index](https://journals.openedition.org/variants/242)). 
@@ -113,7 +127,8 @@ Then:
 2. In the `Styles Pane`, select `All styles` for the `List` option (if it isn’t there yet from styling the abstract).
 3. Find the `Keywords` style, and apply it
 
-**Note** that like with `Abstract`, the `Keywords` style is not found in the usual place (anywhere under the `LodelStyles` ribbon tab).
+> [!NOTE]
+> Like with `Abstract`, the `Keywords` style is not found in the usual place (anywhere under the `LodelStyles` ribbon tab).
 
 ### 2.6 Page Numbers [REQUIRED]
 Next, add another line, where you add the page numbers for the contribution. These are the page numbers as they appear in the finalised PDF version of the journal volume. We number preface materials (preface, introduction) with small roman numerals, and start arabic numerals with the essays. Do not use abbreviations for numbering (e.g. `p.` or `pp.`) — those will be provided by the platform.
@@ -168,7 +183,9 @@ In our pipeline, the bibliography should already be formatted automatically righ
 
 Format the bibliography with the `Bibliography` style, which can be found under `LodelStyles > Paratext`.
 
-**!! Important**: if repeating authors have been replaced by `–––`, remove this formatting and repeat the author’s name instead. That way the platform can process the references and provide links to DOIs etc. where relevant.
+> {!IMPORTANT]
+> If repeating authors have been replaced by `–––`, remove this formatting and repeat the author’s name instead. 
+That way the platform can process the references and provide links to DOIs etc. where relevant.
 
 **Note**: you may want to check the references after the upload, to make sure (for example) that there are no double DOIs in references (e.g. when you provided a DOI, and the platform recognised the reference and added one too).
 
