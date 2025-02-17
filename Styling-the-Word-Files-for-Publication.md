@@ -183,7 +183,7 @@ In our pipeline, the bibliography should already be formatted automatically righ
 
 Format the bibliography with the `Bibliography` style, which can be found under `LodelStyles > Paratext`.
 
-> {!IMPORTANT]
+> [!IMPORTANT]
 > If repeating authors have been replaced by `–––`, remove this formatting and repeat the author’s name instead. 
 That way the platform can process the references and provide links to DOIs etc. where relevant.
 
