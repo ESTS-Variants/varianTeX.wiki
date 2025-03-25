@@ -6,6 +6,8 @@
 
     * [Figures](https://github.com/ESTS-Variants/varianTeX/wiki/Figures)
     * [Formatting citations](https://github.com/ESTS-Variants/varianTeX/wiki/Formatting-citations)
+        * [BibLaTeX](https://github.com/ESTS-Variants/varianTeX/wiki/BibLaTeX)
+        * [Translating citations](https://github.com/ESTS-Variants/varianTeX/wiki/Translating-citations) 
     * [Good to know](https://github.com/ESTS-Variants/varianTeX/wiki/Good-to-know)
 
 5. [From LaTeX (back) to Word](https://github.com/WoutDLN/variantx/wiki/Convert-your-LaTex-(back)-to-Word-Files)

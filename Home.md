@@ -1,8 +1,10 @@
 Welcome to the VariantX wiki!
 
-[VariantX](https://woutdln.github.io/variantx/) is a reusable LaTeX Template for journals in the Humanities. It was originally developed for [Variants](https://journals.openedition.org/variants/) (the journal of the [European Society for Textual Scholarship](https://textualscholarship.eu/)) by [Wout Dillen](https://github.com/WoutDLN).
+[VariantX](https://woutdln.github.io/variantx/) is a reusable LaTeX Template for journals in the Humanities. 
+It was originally developed for [Variants](https://journals.openedition.org/variants/) (the journal of the [European Society for Textual Scholarship](https://textualscholarship.eu/)) by [Wout Dillen](https://github.com/WoutDLN).
 
-In this wiki page, the editors of _Variants_ ([Wout Dillen](https://github.com/WoutDLN) and [Elli Bleeker](https://github.com/bleekere)) document their workflow for transforming multi-format submissions into LaTeX (and PDF), using the [varianTeX](https://github.com/ESTS-Variants/varianTeX) template and [Overleaf](https://www.overleaf.com/). By making this documentation openly accessible, Wout and Elli hope that others may find it easier to (re)use the template. 
+In this wiki page, the editors of _Variants_ document their workflow for transforming multi-format submissions into LaTeX (and PDF), using the [varianTeX](https://github.com/ESTS-Variants/varianTeX) template and [Overleaf](https://www.overleaf.com/). 
+By making this documentation openly accessible, Wout and Elli hope that others may find it easier to (re)use the template. 
 
 
 #### Disclaimer

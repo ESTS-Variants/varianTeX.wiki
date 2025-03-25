@@ -1,29 +1,99 @@
-For citations, the Variants LaTeX template uses the [natbib](http://mirror.koddos.net/CTAN/macros/latex/contrib/natbib/natbib.pdf) package. The following describes the most imporant choices we have made within the paradigm of that package.
+# General information about citations
 
-### Bibliography
+For citations, as with most other styling decisions, we follow the **Chicago Manual of Style** (18th edition), and specifically its `author-date` referencing system.
+Formatting these references is done automatically, by saving references in one or more `.bib` files in the project, [calling on `\usepackage{biblatex-chicago}` in `variantex.sty`](https://github.com/ESTS-Variants/varianTeX/blob/91c1b515a6eb4438d8dd352977274d996d0ef499/variantex.sty#L66-L71) with the `[authordate]` option, and using the relevant BibLaTeX commands in the text. 
+As a result, this page is not so much concerned with how to format the reference, but rather with which commands to use, how to optimally encode all the relevant information in the `.bib` file, how to format the punctuation surrounding the citation in question, etc. 
 
-1. Make a separate BibTeX bibiography for each article, and place the `.bib` file inside `/references/`. 
-2. Add the line `\bibliography{references/subacius}` right before `/end{paper}` in the article's `.tex` file. 
+Below, you will find a quick reference to the most common LaTeX commands and environments we use. 
 
-For example, `\bibliography{references/martinez}` will fetch the bibliography (of cited[!] works) from `/references/martinez.bib`. 
+> [!IMPORTANT]
+> As per general academic practice, **any** direct citation used in a contribution should **always** be accompanied by a reference that points to a full bibliographic reference in the contribution’s bibliography.
+> Especially for direct citations, these references should always include a precise locator where possible. 
+> In most cases, this locator will be a page number, but when the source document does not have page numbers, other locators can be used. 
+> For example: `(Dillen 2025, para. 7)` for ‘paragraph 7’; or `(Pereira 2025, § 2.4)` for ‘section 2.4’. 
+> If the source material does not have any relevant locators (for example, when the citation is quoted from a single web page with very little text on it), indicate this in the reference by using the abbreviation *n.p.* (‘no page number’). 
+> For example: `(Rosignoli 2025, n.p.)`. 
 
-**NOTE:** be aware that sources not quoted in the text will not show up in the bibliography. If the author's bibliography contains sources that are not cited in the text, the question can be asked if should need to be added to the bibliography. A list of relevant but unquoted scholarly editions (for example) may be moved to an annex instead.
+> [!NOTE]
+> When the source material is referred to by means of a paraphrase rather than a direct quotation, precise locators are not strictly necessary.
+> They are, however, still greatly appreciated — especially when the paraphrased argument can be located in a particular section or page of a larger source. 
 
-**NOTE:** sometimes, however, sources are referenced in the text without a full in-text citation (e.g. only an author's name and/or the year of the publication is referenced in the text. In that case, using `\citeyear{KEY}` or `\citeauthor{KEY}` would respectively print the (linked) YEAR or AUTHOR of a source. For example: 
+## In-text citations
+**In most cases**, we use the `\parencite{}` command to generate parenthetical references. 
+The `key` of the reference goes inside the curly brackets `{}`, locators (e.g. page numbers) go in the preceding option in square brackets `[]`. 
+
+For example, the following command outputs `(Morna 1982, 22)`: 
 
 ```
-In citeyear{martinez_refining_2019}, Martinez et al. argued that [...].
+\parencite[22]{morna_poesia_1982}
 ```
 
-would produce: 
+(From: [Defenu 2024](https://github.com/ESTS-Variants/variants_17-18/blob/7048c1385451fbd200dbf2afaa9babe779ee874b/essays/defenu.tex#L227C69-L227C102))
 
-> In 2019, Martinez et al. argued that [...] 
+**To add text that comes before the reference**, inside the parenthesis, use the command with two options; as in `\parencite[pre][post]{key}`. 
+ 
+For example, the following command outputs: `(qtd. in Van Hulle 2019, 15)`:
 
-and also include the reference in the bibliography.
 
-### Block Quotes
+```
+\parencite[qtd. in][15]{van_hulle_towards_2019}
+```
 
-Block quotes use the following embedded environment structure:
+(Simplified version of a case taken from [Beloborodova and Van Hulle 2024](https://github.com/ESTS-Variants/variants_17-18/blob/7048c1385451fbd200dbf2afaa9babe779ee874b/essays/introduction.tex#L223-L224))
+
+It is also possible **to reference multiple works** in the same parenthesis. 
+Note that this construction does have some limitations regarding `[pre]` and `[post]` options (see below)
+
+For example, the following command outputs: `(Hayes 1996; Van Waes 2003)`:
+
+```
+\parencite{hayes_new_1996,van_waes_writing_2003}
+```
+
+(From: [Beloborodova and Van Hulle 2024](https://github.com/ESTS-Variants/variants_17-18/blob/7048c1385451fbd200dbf2afaa9babe779ee874b/essays/introduction.tex#L227C58-L227C106))
+
+**For more complex phrases inside parenthesised references** (e.g. when multiple sources each require page numbers) you may need to construct your own parenthetical reference, by hardcoding the parentheses, and using bare `\cite{}` commands instead. 
+
+For example, the following command outputs: `(Van Houts 1992, cix; Crick 1991, 23–25)`:
+
+```
+(\cite[cix]{van_houts_gesta_1992}; \cite[23–25]{crick_historia_1991})
+```
+
+(From: [Defenu 2024](https://github.com/ESTS-Variants/variants_17-18/blob/7048c1385451fbd200dbf2afaa9babe779ee874b/essays/escobar.tex#L82C8-L82C78))
+
+For a quick reference of all the commands we would be able to use, see [the BibLaTeX Cheat Sheet](https://tug.ctan.org/info/biblatex-cheatsheet/biblatex-cheatsheet.pdf). 
+
+### Punctuation
+We use double quotation marks for quotes, and single quotations marks for quotes-within-quotes and the like. 
+In LaTeX, quotation marks are rendered by using one or two backticks `(``)` at the start of the quote, and one or two single quotation marks `(‘’)` at the end. 
+So for example:
+
+```
+This sentence ``contains a quote’’ in the middle of the sentence.
+```
+
+When the citation ends the sentence, place the full stop outside of the quotation marks like so:
+
+```
+This sentence contains a quote ``at the end of the sentence’’.
+```
+
+Note that in most cases, this awkward construction can be easily avoided through the strategic placement of the reference (which, as the [[General information about citations]] explains, is required for citations. 
+For example: 
+
+```
+This sentence contains a quote ``at the end of the sentence’’ \parencite[pagenr]{KEY}.
+```
+
+This will render as follows:
+> This sentence contains a quote “at the end of the sentence” (author year, pagenr). 
+
+## Block quotes
+Quotations that are longer than five lines or prose (or three lines of verse, or include paragraph or stanza breaks) should be formatted as block quotes.
+We do this by using the `\begin{quote}` environment. 
+The reference to the quote is always mentioned at the end of the `{quote}` environment, using an embedded `\begin{flushright}` environment to align the reference to the right.
+For example:
 
 ```
 \begin{quote}
@@ -37,9 +107,12 @@ The Multi-Line quotation.
 \end{quote}
 ```
 
-### Block Quotes as Figures
+### Keeping block quotes together
 
-Sometimes you want to treat a block quote like a figure. For example when you want to prevent it from spilling over to the next page, and/or when you want to be able to give it a \caption{}. A use case here would be, for example, when you're quoting an entire poem. In those cases, you can just wrap a \begin{figure} and \end{figure} around your quote:
+Sometimes you want to treat a block quote like a figure. 
+For example when you want to prevent it from spilling over to the next page, and/or when you want to be able to give it a `\caption{}`. 
+A use case here would be, for example, when you’re quoting an entire poem. 
+In those cases, you can just wrap a `\begin{figure}` and `\end{figure}` around your quote:
 
 ```
 \begin{figure}
@@ -58,55 +131,6 @@ The Poem.
 
 This will preserve all of the regular block quote formatting, while preventing the quote from breaking up and bleeding into the next page. 
 
-#### Note: 
-You should be aware, however, this approach may bring up new issues with any footnotes you might want to attach to your quote. For more information on how to deal with footnotes inside a figure or table, check out the guidelines for [Basic Formatting](https://github.com/WoutDLN/varianTeX/wiki/Basic-Formatting).
-
-### Regular In-Text Citations
-
-In most cases, `\citep[note][pagenr]{KEY}` for in-text citation inside parentheses). 
-
-For example (given a matching BibTeX key pair), `\citep[see][42]{martinez_refining_2019}` would produce: 
-
-> (see Martinez et al. 2019, 42)
-
-In this command, the two arguments in between [square brackets] are optional. 
-
-When we want to reference a page range, rather than a single page, we can use a dash to do so. _Variants_ uses an `m-dash' to span the page range, which could for example look like this: 
-
-```
-\citep[20--22]{zeller_record_1995}
-```
-
-Of course, you can use single dashes too, according to your own preferences: the most important thing will be to choose one method and be consistent throughout your publication. To double-check that everyone has encoded these range markers in the same way, you can use the following RegEx expression to find all occurrences of ranged in-text references: 
-
-```
-cite.*[0-9]-
-```
- 
-### In-Text Citations without Parentheses
-
-Sometimes, we need to use in-text citations _without_ parentheses -- e.g. in footnotes. For this, it's best to use `\citealt{KEY}` (as the default `citet{KEY}` places parentheses arount the YEAR -- which we do not want in Variants. 
-
-For example, `\citealt{martinez_refining_2019}` would produce:
-
-> Martines et al. 2019.  
-
-### BibTeX and Diacritics
-
-It is good realize that BibTeX treats all letters with diacrits as special characters. This means that when an author's name starts with a letter with a diacritic, it will put that bibliographic entry _at the end_ of the (alphabetically ordered) `\bibliography{}` section. For example, a reference work by the author `Viktorija Šeina` will appear _after_ an entry by `Hans Zeller` -- rather than among the `S`-entries, where it belongs (in alphabetised English-language lists, in any case). 
-
-To solve this issue, you can replace the relevant character(s) with codes in the `.bib` file. For example, when you change: 
-```
-@article{
-author = {Šeina, Viktorija},
-}
-``` 
-into:
-```
-@article{	
-author = {{\v S}eina, Viktorija},
-}
-``` 
-this will treat the first letter as an `S` rather than as a special character. It is probably good practice to replace all diacritic signs in your `.bib` files, but that is a whole lot of work, so I recommend only doing this where it causes issues. 
-
-As the example shows, the special character is replaced by a stripped down version of that letter, preceded by a code for the diacritic, in between curly brackets. For more examples of codes for diacritics, [see this StackOverflow thread](https://tex.stackexchange.com/questions/57743/how-to-write-ä-and-other-umlauts-and-accented-letters-in-bibliography). 
+> [!CAUTION]
+> You should be aware, however, this approach may bring up new issues with any footnotes you might want to attach to your quote. 
+> For more information on how to deal with footnotes inside a figure or table, check out the guidelines for [Basic Formatting](https://github.com/WoutDLN/varianTeX/wiki/Basic-Formatting).

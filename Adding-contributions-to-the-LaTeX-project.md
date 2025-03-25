@@ -1,6 +1,10 @@
 ## Adding compatible `.tex` files to VariantX 
 
-It is recommended that authors use the "VariantX For Authors" template (available [on GitHub](https://github.com/WoutDLN/variantx-for-authors) and [as an Overleaf Template](https://www.overleaf.com/latex/templates/submission-template-to-variants-for-authors/znsqffgrvshv)), to submit fully compatible `.tex` files for the VariantX template. In this case, just upload the submitted `.tex` files in the relevant directory of your LaTeX project (`essays/`, `reviews/`, or any subcategory of your own design), and add them to the compiled document writing the `\include{path/to/file}` command where you want the contribution to appear (i.e. somewhere between `\thispagestyle{empty}` and `\end{document}`). **Note** that the filename in the `\include{}` command does not record the `.tex` extension. 
+It is recommended that authors use the "VariantX For Authors" template (available [on GitHub](https://github.com/WoutDLN/variantx-for-authors) and [as an Overleaf Template](https://www.overleaf.com/latex/templates/submission-template-to-variants-for-authors/znsqffgrvshv)), to submit fully compatible `.tex` files for the VariantX template. 
+In this case, just upload the submitted `.tex` files in the relevant directory of your LaTeX project (`essays/`, `reviews/`, or any subcategory of your own design), and add them to the compiled document writing the `\include{path/to/file}` command where you want the contribution to appear (i.e. somewhere between `\thispagestyle{empty}` and `\end{document}`). 
+> [!NOTE]
+>
+The filename in the `\include{}` command does not record the `.tex` extension. 
 
 > [!TIP]
 > Feel free to comment out any template-files you do not want to visualise by writing a `%` sign at the start of the relevant `\include{}` command.  
@@ -11,7 +15,9 @@ If you allow authors to submit `.docx` files instead, you can transform then int
 
 ### Install `pandoc`
 
-To transform `.docx` submissions into `.tex` files, we use the command line tool [pandoc](https://pandoc.org). This tool provides a first round of automated, simple transformations (such as transforming text formatting into the right LaTeX commands, such as \emph{} for italics). Download this open source tool from [the official pandoc website](https://pandoc.org), and follow the installation instructions.
+To transform `.docx` submissions into `.tex` files, we use the command line tool [pandoc](https://pandoc.org). 
+This tool provides a first round of automated, simple transformations (such as transforming text formatting into the right LaTeX commands, such as \emph{} for italics). 
+Download this open source tool from [the official pandoc website](https://pandoc.org), and follow the installation instructions.
 
 ### Transformation commands
 
@@ -42,4 +48,5 @@ When the LaTeX project is recompiled, check if there are any errors. The bibliog
 
 ### Unrecognized character errors
 
-Another common error is that some characters are not recognised in the referenced encoding scheme. To declare new, unrecognized characters, add their unicode code in a `\DeclareUnicodeCharacter{45E}{}` line in the `preamble/encoding.tex` file.
+Another common error is that some characters are not recognised in the referenced encoding scheme. 
+To declare new, unrecognized characters, add their unicode code in a `\DeclareUnicodeCharacter{45E}{}` line in the `preamble/encoding.tex` file.
