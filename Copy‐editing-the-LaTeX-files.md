@@ -1,8 +1,5 @@
-# Copy editing the LaTeX files
-
 After adding compatible `.tex` files to your LaTeX project, referencing them in your `main.tex` file, and recompiling your PDF document, you will likely want to fix some formatting issues. 
 The following methods can be used to make the contribution conform to the layout of the Variants journal. 
-
 
 ## Fix all unrecognized \(sub)sections
 
@@ -30,3 +27,16 @@ To type an em-dash:
 
 - on MacOS, press: `Option`+`Shift`+`-`
 - on Windows, use an [Alt Code](https://en.wikipedia.org/wiki/Alt_code): `Alt`+`0151`
+
+## Some useful text formatting commands
+
+- `\sout{}` renders text as <del>struck out</del>. Peer reviewed full papers in _Variants_ start with a few words in small caps.
+- `\textsc{}` renders text in '[small caps](https://en.wikipedia.org/wiki/Small_caps)'. 
+- `\textit{}` renders text in _italics_.
+- `\textbf{}` renders text in **bold**.
+- `\underline{}` <u>underlines</u> text.
+- `\textsuperscript{}` renderst text in <sup>superscript</sup>.
+- `\textsubscript{}` renders text in <sub>subscript</sub>.
+- `\hspace{1em}` provides a horizontal space of `1em` in size. Adjust the number to provide make the space longer or shorter.
+- `\ldots` should be used to write three consecutive dots, as in an ellipsis. For example, `[\ldots]` becomes `[...]`.
+
