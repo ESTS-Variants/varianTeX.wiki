@@ -39,7 +39,7 @@ pandoc -o martinez.tex V14_Martinez_final.docx
 ### Add the contribution to the LaTeX project
 1. In Overleaf, duplicate the relevant template (`essays/my-essay.tex` for essays, or `reviews/my-review.tex` for reviews), and rename the file (e.g. using the surname of the first author). 
 2. Fill out the metadata (lines 1 to 30) following the commented instructions
-3. Copy the text from your pandoc-converted `.tex`, and paste it in between `\section*{}` and `\bibliography{references/my-bibliography}`. 
+3. Copy the text from your pandoc-converted `.tex`, and paste it in between `\section*{}` and `\begin{flushleft} [...] \end{flushleft}`. 
 4. Reference the file in the `main.tex` document, as detailed above. 
 5. Click on the 'Recompile' button. 
 
