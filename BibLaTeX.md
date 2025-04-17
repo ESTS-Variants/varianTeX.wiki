@@ -1,6 +1,6 @@
 # BibLaTeX
 
-> [!CAUTION!]
+> [!CAUTION]
 > This page is still a work in progress, with notes to self etc.
 
 > [!IMPORTANT]
