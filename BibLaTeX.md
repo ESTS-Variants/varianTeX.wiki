@@ -27,9 +27,9 @@ To add publications as ‘forthcoming’ in the bibliography, use:
 ### Including Original Dates
 Using BibLaTeX has made it possible to print both the date of the original publication and the specific edition in the reference and bibliography by using the following in the biblatex file:
 ```
-date = {2024}
-origdate = {0000}
-options = {cmsdate=both}
+date = {2024},
+origdate = {0000},
+options = {cmsdate=both},
 
 ```
 This will visualise both the original’s and edition’s dates correctly, both in the in-text reference, and in the bibliography.
