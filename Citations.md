@@ -101,7 +101,7 @@ For example:
 The Multi-Line quotation.
 
 \begin{flushright}
-\citep[PAGENR]{KEY}
+\parencite[PAGENR]{KEY}
 \end{flushright}
 
 \end{quote}
@@ -121,7 +121,7 @@ In those cases, you can just wrap a `\begin{figure}` and `\end{figure}` around y
 The Poem.
 
 \begin{flushright}
-\citep[PAGENR]{KEY}
+\parencite[PAGENR]{KEY}
 \end{flushright}
 
 \end{quote}
