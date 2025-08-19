@@ -116,7 +116,7 @@ For next time: look into using `\cite*` instead. Read somewhere that that might 
 > !CAUTION
 > When `publisher = {}` contains `and`, this is changed into a `/`. 
 > For example: `publisher = {Chapman and Hall}` becomes: `Chapman / Hall` in the Bibliography. 
-> This can be fixed by surrounding the `and` with `{curly brackets}`, like so: `publisher = {Chapman {and}} Hall}` 
+> This can be fixed by surrounding the `and` with `{curly brackets}`, like so: `publisher = {Chapman {and} Hall}` 
 
 ### Missing information in parenthesised reference because of repeated information
 
