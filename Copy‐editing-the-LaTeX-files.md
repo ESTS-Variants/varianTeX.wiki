@@ -4,7 +4,13 @@ The following methods can be used to make the contribution conform to the layout
 ## Fix all unrecognized \(sub)sections
 
 If the author didn't use Heading templates, (sub)section titles will just be treated as formatting. 
-They still need to be manually changed into `\section{}`, `\subsection{}`, etc. where appropriate. Don't forget the asterix if sections have no section numbers (e.g. `\section*{TITLE}`). 
+They still need to be manually changed into `\section{}`, `\subsection{}`, etc. where appropriate. Don't forget the asterix if sections have no section numbers (e.g., `\section*{Title}`). 
+
+As a rule, (sub)section headings basically look like a regular sentence, but without the full stop. You can use \emph{} to italicise parts (e.g., titles of works), and you can use capital letters to start proper names etc., but otherwise words are not capitalised. For example:
+```
+\section{Main aspects of Fernando Pessoa's poetics}
+```
+(see [Defenu 2024](https://github.com/ESTS-Variants/variants_17-18/blob/7048c1385451fbd200dbf2afaa9babe779ee874b/essays/defenu.tex#L88))
 
 ## Change em-dashes
 
