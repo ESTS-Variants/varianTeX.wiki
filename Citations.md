@@ -52,15 +52,16 @@ For example, the following command outputs: `(Hayes 1996; Van Waes 2003)`:
 
 (From: [Beloborodova and Van Hulle 2024](https://github.com/ESTS-Variants/variants_17-18/blob/7048c1385451fbd200dbf2afaa9babe779ee874b/essays/introduction.tex#L227C58-L227C106))
 
-**For more complex phrases inside parenthesised references** (e.g. when multiple sources each require page numbers) you may need to construct your own parenthetical reference, by hardcoding the parentheses, and using bare `\cite{}` commands instead. 
 
-For example, the following command outputs: `(Van Houts 1992, cix; Crick 1991, 23–25)`:
+It is even possible **to reference multiple works that each require their own page numbers** (or other pre- or post-notes). To do so, we use `\parencites{}`, which basically chains the contents of multiple `\parencite` commands together.
+
+For example, the following command outputs: `(see e.g., Creasy 2017, 563; Mackinnon 2020; McRae 2016, 59)`
 
 ```
-(\cite[cix]{van_houts_gesta_1992}; \cite[23–25]{crick_historia_1991})
+\parencites[see e.g.,][563]{creasy_complete_2017}{mackinnon_aesthetic_2020}[59]{mcrae_review_2016}
 ```
 
-(From: [Defenu 2024](https://github.com/ESTS-Variants/variants_17-18/blob/7048c1385451fbd200dbf2afaa9babe779ee874b/essays/escobar.tex#L82C8-L82C78))
+(From: [Levina 2025](https://github.com/ESTS-Variants/variants_19/blob/5afae487204094a81d50ca957169371405dddb5c/essays/levina.tex#L396))
 
 For a quick reference of all the commands we would be able to use, see [the BibLaTeX Cheat Sheet](https://tug.ctan.org/info/biblatex-cheatsheet/biblatex-cheatsheet.pdf). 
 
