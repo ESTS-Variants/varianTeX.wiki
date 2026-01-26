@@ -22,9 +22,7 @@ Below, you will find a quick reference to the most common LaTeX commands and env
 ### Using `\parencite{}` 
 In most cases, we use the `\parencite{}` command to generate parenthetical references. 
 #### Including page numbers
-The `key` of the reference goes inside the curly brackets `{}`, locators (e.g. page numbers) go in the preceding option in square brackets `[]`. 
-
-For example, the following command outputs `(Morna 1982, 22)`: 
+The `key` of the reference goes inside the curly brackets `{}`, locators (e.g. page numbers) go in the preceding option in square brackets `[]`. For example, the following command outputs `(Morna 1982, 22)`: 
 
 ```
 \parencite[22]{morna_poesia_1982}
@@ -33,9 +31,7 @@ For example, the following command outputs `(Morna 1982, 22)`:
 (From: [Defenu 2024](https://github.com/ESTS-Variants/variants_17-18/blob/7048c1385451fbd200dbf2afaa9babe779ee874b/essays/defenu.tex#L227C69-L227C102))
 
 #### Including more information inside the parenthesis
-To add text that comes before the reference, inside the parenthesis, use the command with two options; as in `\parencite[pre][post]{key}`. 
- 
-For example, the following command outputs: `(qtd. in Van Hulle 2019, 15)`:
+To add text that comes before the reference, inside the parenthesis, use the command with two options; as in `\parencite[pre][post]{key}`. For example, the following command outputs: `(qtd. in Van Hulle 2019, 15)`:
 
 
 ```
@@ -45,9 +41,7 @@ For example, the following command outputs: `(qtd. in Van Hulle 2019, 15)`:
 (Simplified version of a case taken from [Beloborodova and Van Hulle 2024](https://github.com/ESTS-Variants/variants_17-18/blob/7048c1385451fbd200dbf2afaa9babe779ee874b/essays/introduction.tex#L223-L224))
 
 #### Referencing multiple works in a single parenthesis
-It is also possible to reference multiple works in the same parenthesis. 
-
-For example, the following command outputs: `(Hayes 1996; Van Waes 2003)`:
+It is also possible to reference multiple works in the same parenthesis. For example, the following command outputs: `(Hayes 1996; Van Waes 2003)`:
 
 ```
 \parencite{hayes_new_1996,van_waes_writing_2003}
@@ -69,10 +63,11 @@ For example, the following command outputs: `(see e.g., Creasy 2017, 563; Mackin
 (From: [Levina 2025](https://github.com/ESTS-Variants/variants_19/blob/5afae487204094a81d50ca957169371405dddb5c/essays/levina.tex#L396))
 
 #### When and how to use `\textcite{}`
-Especially in the footnotes, the reference sometimes becomes part of the text itself. Think, for example, of footnotes that suggest further reading, such as: "See e.g., [SOURCE]". For these references, the author's name is taken out of the parenthesis, by using `\textcite{}` instead of `parencite{}`. 
+Especially in the footnotes, the reference sometimes becomes part of the text itself. Think, for example, of footnotes that suggest further reading, such as: "See e.g., [SOURCE]". For these references, the author's name is taken out of the parenthesis, by using `\textcite{}` instead of `parencite{}`. For example: 
 
-For example: 
-```\footnote{See also \textcite[121--125, 612--636]{foscolo_dalle_1994}.}
+```
+\footnote{See also \textcite[121--125, 612--636]{foscolo_dalle_1994}.}
+```
 
 Will output:
 > See also Foscolo (1994, 121–125, 612–636).
@@ -80,12 +75,12 @@ Will output:
 (From: [Vagata 2025](https://github.com/ESTS-Variants/variants_19/blob/5afae487204094a81d50ca957169371405dddb5c/essays/vagata.tex#L101))
 
 #### When and how to use `textcites{}` (plural!)
-Like with `\parencite{}` vs. `\parencites{}`, we can use `\textcites{}` to produce more complex `\textcite{}` commands, to chain together multiple references, each with their own `[pre]` and `[post]` notes.
+Like with `\parencite{}` vs. `\parencites{}`, we can use `\textcites{}` to produce more complex `\textcite{}` commands, to chain together multiple references, each with their own `[pre]` and `[post]` notes. For example: 
 
-For example: 
 ```
 See, for example: \textcites[64-79]{eggert_work_2019}[75-92]{shillingsburg_scholarly_1986}[159]{bushell_text_2009}.
 ```
+
 Will output: 
 >  See, for example: Eggert (2019, 64–79), Shillingsburg (1986, 75–92), and Bushell (2009, 159).
 
