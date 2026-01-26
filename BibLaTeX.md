@@ -63,7 +63,7 @@ That is why, for example, the following reference:
 Outputs as: 
 > TEI Consortium. 2023. “History.” Paris: TEI Consortium, hosted by Huma-Num. Accessed June 30, 2023. https://tei-c.org/about/history
 
-==(From: Deicke 2024 in V17-18).==
+(From [Deicke 2024](https://github.com/ESTS-Variants/variants_17-18/blob/7048c1385451fbd200dbf2afaa9babe779ee874b/references/deicke.bib#L158-L166))
 
 ## Referencing sources without a normal citation
 
