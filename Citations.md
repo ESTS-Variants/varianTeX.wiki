@@ -160,7 +160,6 @@ For an example of the default behaviour, see [line 58 in Neyt 2025](https://gith
 ```
 counterpart, creative recurrence (92): a genetic approach 
 ```
-in response to a similar reference in [line 56](https://github.com/ESTS-Variants/variants_19/blob/5afae487204094a81d50ca957169371405dddb5c/essays/neyt.tex#L56).
 
 For an example of the adjusted behaviour, see [line 83 in Johansson 2025](https://github.com/ESTS-Variants/variants_19/blob/5afae487204094a81d50ca957169371405dddb5c/essays/johansson.tex#L83), which outputs as:
 ```
