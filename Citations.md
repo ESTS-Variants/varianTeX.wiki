@@ -134,3 +134,24 @@ This will preserve all of the regular block quote formatting, while preventing t
 > [!CAUTION]
 > You should be aware, however, this approach may bring up new issues with any footnotes you might want to attach to your quote. 
 > For more information on how to deal with footnotes inside a figure or table, check out the guidelines for [Basic Formatting](https://github.com/WoutDLN/varianTeX/wiki/Basic-Formatting).
+
+## Problem fixes
+
+### Missing information in parenthesised reference because of repeated information
+
+> [!CAUTION]
+> Sometimes, BibLaTeX automatically skips `author-date` (e.g. only printing the page number) because it comes from the same source as the previous reference. 
+> This is great when both references are close together, but sometimes they are further apart (perhaps even belonging to a previous section). 
+> This can be fixed by using the `\mancite` command. 
+
+For example, the default behaviour is as follows: 
+`This ``is a quote’’ \parencite[1]{dillen_variantex_2024}, and ``this quote comes from the same source'' \parencite[2]{dillen_variantex_2024}.`
+
+Which would output as:
+> This “is a quote” (Dillen 2024, 1), and “this quote comes from the same source” (2).
+
+To stop this behaviour, you can use:
+`This ``is a quote’’ \parencite[1]{dillen_variantex_2024}, and ``this quote comes from the same source'' \mancite\parencite[2]{dillen_variantex_2024}.`
+
+Which would output as:
+> This “is a quote” (Dillen 2024, 1), and “this quote comes from the same source” (Dillen 2024, 2).
