@@ -20,7 +20,7 @@ Below, you will find a quick reference to the most common LaTeX commands and env
 
 ## In-text citations
 ### Using `\parencite{}` 
-**In most cases**, we use the `\parencite{}` command to generate parenthetical references. 
+In most cases, we use the `\parencite{}` command to generate parenthetical references. 
 #### Including page numbers
 The `key` of the reference goes inside the curly brackets `{}`, locators (e.g. page numbers) go in the preceding option in square brackets `[]`. 
 
@@ -33,7 +33,7 @@ For example, the following command outputs `(Morna 1982, 22)`:
 (From: [Defenu 2024](https://github.com/ESTS-Variants/variants_17-18/blob/7048c1385451fbd200dbf2afaa9babe779ee874b/essays/defenu.tex#L227C69-L227C102))
 
 #### Including more information inside the parenthesis
-**To add text that comes before the reference**, inside the parenthesis, use the command with two options; as in `\parencite[pre][post]{key}`. 
+To add text that comes before the reference, inside the parenthesis, use the command with two options; as in `\parencite[pre][post]{key}`. 
  
 For example, the following command outputs: `(qtd. in Van Hulle 2019, 15)`:
 
