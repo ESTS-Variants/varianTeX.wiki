@@ -42,7 +42,6 @@ For example, the following command outputs: `(qtd. in Van Hulle 2019, 15)`:
 (Simplified version of a case taken from [Beloborodova and Van Hulle 2024](https://github.com/ESTS-Variants/variants_17-18/blob/7048c1385451fbd200dbf2afaa9babe779ee874b/essays/introduction.tex#L223-L224))
 
 It is also possible **to reference multiple works** in the same parenthesis. 
-Note that this construction does have some limitations regarding `[pre]` and `[post]` options (see below)
 
 For example, the following command outputs: `(Hayes 1996; Van Waes 2003)`:
 
