@@ -72,18 +72,8 @@ Outputs as:
 > In these cases, we need to find another way to reference them with a BibLaTeX command, to make sure they are mentioned in the bibliography.
 > We can do this by generating the title or date of the source in the text through a BibLaTeX command.
 
-### Generating the source’s date
-
-==SOME TESTING NEEDED==
-
-- check if `pandoc` generates dates based on `\cite*{}`!
-- Check if LaTeX generates date ranges with `\cite*{}
-  - If so, recommend `\cite*{}` in all cases
-  - If not, use `\citeyear{}` as much as possible, and `\citedate{}` when necessary (e.g. date ranges), keeping in mind that `pandoc` will miss these later on
-
-==current recommendations==
-### `\{citeyear}` and date ranges
-If you need to cite the parenthesized year in the text (to make the reference show up in the bibliography, but the source’s year is actually a range of years, `\citeyear{}` will only cite the start year. Use `\citedate{}` instead. 
+### Generate the source’s date with `\citedate{}`
+Usually, it's possible to use either `\citeyear{}` or `\citedate{}`, but we prefer the latter, because it also generates date ranges correctly where relevant (which `\citeyear{}` does not). 
 
 So for a reference like:
 ```
@@ -99,21 +89,24 @@ So for a reference like:
 ```
 
 `\citeyear{jarry_oeuvres_1972}` will output:
-(1972)
+> (1972)
 
 While `\citedate{jarry_oeuvres_1972)` will output:
-(1972–88)
+> (1972–88)
 
-**!!** use this sparingly! `\citedate{}` is not recognised by `pandoc`, and does not output a reference! Neither in-text, nor in the bibliography!
-
-For next time: look into using `\cite*` instead. Read somewhere that that might work.
 
 ## `\citetitle{}`
-`pandoc` also has an issue with `\citetitle{}` (not just `\citedate{}`, see above). So check for the command and make sure not text is missing. ==Use case in Robinson 2024.==
+You can generate a source's title through `\citetitle{}`. For example, in [Frost 2025]https://github.com/ESTS-Variants/variants_19/blob/5afae487204094a81d50ca957169371405dddb5c/essays/frost.tex#L788(): 
+```
+in \citetitle{breton_magnetic_2020} (1920).
+```
+
+outputs as: 
+> in _The Magnetic Fields_ (1920).
 
 ## Known problems with fixes
 ### Use of the word ‘and’ in BibLaTeX tags
-> !CAUTION
+> [!CAUTION]
 > When `publisher = {}` contains `and`, this is changed into a `/`. 
 > For example: `publisher = {Chapman and Hall}` becomes: `Chapman / Hall` in the Bibliography. 
 > This can be fixed by surrounding the `and` with `{curly brackets}`, like so: `publisher = {Chapman {and} Hall}` 
