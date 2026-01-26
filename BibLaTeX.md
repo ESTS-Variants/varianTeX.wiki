@@ -222,9 +222,9 @@ Will output the reference:
 
 ## Referencing (BA, MA, PhD) theses
 To specify the type of thesis that is referenced, the values in the `@thesis` `type` field follows a controlled vocabulary. Specifically:
-- `type = {bathesis}` for a Bachelor's thesis;
-- `type = {mathesis}` for a Master's thesis; and
-- `type = {phdthesis}` for a PhD dissertation.
+- `type = {bathesis},` for a Bachelor's thesis;
+- `type = {mathesis},` for a Master's thesis; and
+- `type = {phdthesis},` for a PhD dissertation.
 
 Please use this controlled vocabulary, because it is what generates the thesis type text in the full reference in the bibliography. For example: 
 
