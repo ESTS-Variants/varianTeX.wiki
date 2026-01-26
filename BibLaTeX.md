@@ -124,9 +124,57 @@ outputs as:
 
 
 ## Referencing online content
-### Referencing online journals, book chapters, etc.
+### Referencing open access journals, book chapters, monographs, edited volumes, etc.
+Wherever possible, a permanent link to an authoritative open access version of referenced sources should be added to their BibLaTeX entry.  In many cases, especially recent academic literature will have a DOI associated with it, which can serve as such a link. If no DOI is available, other permalinks are acceptable too (and preferred to not including a link at all). 
+
 #### Referencing content _with_ a DOI
+When a reference has a DOI, the source's **identifier** should be added in the `doi` field in the `.bib` file. This identifier is basically everything after `https://doi.org/`.
+
+```
+@article{consalvo2017a,
+  author = {Consalvo, Mia},
+  date = {2017},
+  title = {When Paratexts Become Texts: De-Centering the Game as Text},
+  volume = {34},
+  pages = {177--83},
+  doi = {10.1080/15295036.2017.1304648},
+  journal = {Critical Studies in Media Communication},
+  number = {2}
+}
+```
+
+Will output:
+> Consalvo, Mia. 2017. “When Paratexts Become Texts: De-Centering the Game as Text.” Critical Studies in Media Communication 34 (2): 177–83. [https://doi.org/10.1080/15295036.2017.1304648.](https://doi.org/10.1080/15295036.2017.1304648)
+
+(From: [Jones 2025](https://github.com/ESTS-Variants/variants_19/blob/5afae487204094a81d50ca957169371405dddb5c/references/jones.bib#L1C1-L10C2))
+
+>[!NOTE]
+When we include a DOI, we do not need to include an `urldate`.
+
 #### Referencing content _without_ a DOI
+When the referenced source does not have a DOI, but it **does** have another type of permalink, we can add that instead. 
+
+For example:
+```
+@article{boyer_ricchezze_1965,
+    title = {Le ricchezze artistiche della Toscana e l'occupazione Francese del 1799},
+    volume = {123},
+    url = {https://www.jstor.org/stable/26252376},
+    pages = {80--93},
+    number = {1},
+    journaltitle = {Archivio Storico Italiano},
+    author = {Boyer, Ferdinand},
+    urldate = {2025-05-04},
+    date = {1965},
+}
+```
+
+Will output:
+> Boyer, Ferdinand. 1965. “Le ricchezze artistiche della Toscana e l’occupazione Francese del 1799.” Archivio Storico Italiano 123 (1): 80–93. Accessed May 4, 2025. [https://www.jstor.org/stable/26252376.](https://www.jstor.org/stable/26252376)
+
+>[!NOTE] 
+> When the permalink is a regular `url` (not: a `doi`), we **do** require a `urldate` to record the time the link was last checked.
+
 ### Referencing websites
 #### When to add a webpage to the bibliography
 When authors reference a general website, a link to the homepage (in parenthesis in the text, or with more context in a footnote) suffices, and the web page does not need to be included in the references. For example, to refer to the Beckett Digital Manuscript Project in general (e.g. as an example of a Digital Scholarly Edition), it would be enough to just include the following in the text:
@@ -135,7 +183,7 @@ When authors reference a general website, a link to the homepage (in parenthesis
 like, for example, the Beckett Digital Manuscript Project (\url{www.beckettarchive.org}). 
 ```
 
-Conversely, when authors reference a specific web page, to describe its contents or layout, or quote from the web page in question, the reference needs to be included in the essay's bibliography (and hence: `.bib` file). In this case, we try to archive the web page using [the Wayback Machine](https://web.archive.org), and add the archive link and date to the reference (see below). If this fails (e.g. because the page keeps failing to archive), a URL and 'accessed on' date can suffice instead. 
+Conversely, when authors reference a specific web page, to describe its contents or layout, or quote from the web page in question, the reference needs to be included in the essay's bibliography (and hence: `.bib` file). In this case, we try to archive the web page using [the Wayback Machine](https://web.archive.org), and add the archive link and date to the reference (see below). If this fails (e.g. because the page keeps failing to archive), a `url` and 'urldate' date can suffice instead. 
 
 #### Archiving web pages with the Wayback Machine
 The easiest thing to do is to visit [the Wayback Machine](https://web.archive.org), enter the URL, and see if it has been archived recently. If it has, the application will show a calendar where you can hover over a highlighted date to reveal one or more timestamps. Click on a relevant time stamp, and it will load the archived page. 
@@ -145,7 +193,7 @@ If the page has not yet been archived, or you suspect the latest archived versio
 #### Adding the archived pages to the reference
 Once you arrive at the archived page in the Wayback Machine, you can add it to the .bib reference using the `addendum` field, using the following formula: 
 ```
-url.      = {[BASEURL]},
+url      = {[BASEURL]},
 addendum  = {\href{[ARCHIVE-URL}{Archived using the Wayback Machine on [MONTH] [DAY], [YEAR]}},
 ```
 Where: 
@@ -165,12 +213,12 @@ For example:
 ```
 
 Will output the reference:
-> Mooney, Linne R., Daniel W. Mosser, Elizabeth Solopova, et al., eds. 2011b–. “DIMEV 3000.” The DIMEV: An Open-Access, Digital Edition of the Index of Middle English Verse. [Archived using the Wayback Machine on August 23, 2025.](https://web.archive.org/web/20210515195925/https://www.dimev.net/record.php?recID=3000)[https://www.dimev.net/record.php?recID=3000.](https://www.dimev.net/record.php?recID=3000)
+> Mooney, Linne R., Daniel W. Mosser, Elizabeth Solopova, et al., eds. 2011b–. “DIMEV 3000.” The DIMEV: An Open-Access, Digital Edition of the Index of Middle English Verse. [Archived using the Wayback Machine on August 23, 2025.](https://web.archive.org/web/20210515195925/https://www.dimev.net/record.php?recID=3000) [https://www.dimev.net/record.php?recID=3000.](https://www.dimev.net/record.php?recID=3000)
 
 (From: [Sargent 2025](https://github.com/ESTS-Variants/variants_19/blob/5afae487204094a81d50ca957169371405dddb5c/references/sargent.bib#L613-L620))
 
 > [!NOTE]
-> This makes it 
+> By archiving the web page and recording the archival date, readers can always return to the web page in its current state (or, at least: as much as the Wayback Machine was able to archive), even if that page is updated or changed in any way, or even removed from the internet. This is a much more future-proof way of making the referenced content available for validating in the long term. Note also that doing so effectively makes the `urldate` field redundant, and no longer needs to be recorded in the reference.
 
 ## Known problems with fixes
 ### Use of the word ‘and’ in BibLaTeX tags
