@@ -62,7 +62,7 @@ Will sort under `D` (rather than `B`). (From: [Frost 2025](https://github.com/ES
 
 ### Referring to groups as authors or editors 
 
-To add a group of people to the `author` or `editor` field in a reference, you can treat the whole group as a ‘first name’ by surrounding it with additional `author = {{curly brackets}}`
+To add a group of people to the `author` or `editor` field in a reference, you can also treat the whole group as a ‘first name’ by surrounding in extra `{`curly brackets`}`.
 
 When the group is considered a collective of ‘editors’, and you need to address them as such (i.e. in the plural), you can force this in BibLaTeX by setting the `editortype` to `{editors}`. 
 
