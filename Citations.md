@@ -66,7 +66,7 @@ For example, the following command outputs: `(see e.g., Creasy 2017, 563; Mackin
 Especially in the footnotes, the reference sometimes becomes part of the text itself. Think, for example, of footnotes that suggest further reading, such as: "See e.g., [SOURCE]". For these references, the author's name is taken out of the parenthesis, by using `\textcite{}` instead of `parencite{}`. For example: 
 
 ```
-\footnote{See also \textcite[121--125, 612--636]{foscolo_dalle_1994}.}
+See also \textcite[121--125, 612--636]{foscolo_dalle_1994}.
 ```
 
 Will output:
