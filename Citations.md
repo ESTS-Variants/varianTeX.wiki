@@ -144,28 +144,10 @@ This will preserve all of the regular block quote formatting, while preventing t
 > This is great when both references are close together, but sometimes they are further apart (perhaps even belonging to a previous section). 
 > This can be fixed by using the `\mancite` command. 
 
-For example, the default behaviour is as follows. This next LaTeX 
-```
-Van Hulle wishes to introduce ``a principle of concurrent writing or \emph{creative concurrence} 
-in genetic criticism, which implies reconstructing the everyday reality of how a work, in all 
-its draft versions, interacted with the other works that populated the author's writing desk at 
-any given moment'' \parencite[113]{van_hulle_genetic_2022}. Moreover, creative concurrence cannot 
-be studied without its diachronic counterpart, \emph{creative recurrence} 
-\parencite[92]{van_hulle_genetic_2022}
-```
-
-Becomes:
-```
-Van Hulle wishes to introduce “a principle of concurrent writing or creative concurrence in 
-genetic criticism, which implies reconstructing the everyday reality of how a work, in all 
-its draft versions, interacted with the other works that populated the author’s writing desk 
-at any given moment” (Van Hulle 2022, 113). Moreover, creative concurrence cannot be studied 
-without its diachronic counterpart, creative recurrence (92)
-```
-
+For example, the default behaviour would mean that 
 `This ``is a quote’’ \parencite[1]{dillen_variantex_2024}, and ``this quote comes from the same source'' \parencite[2]{dillen_variantex_2024}.`
 
-Which would output as:
+would output as:
 > This “is a quote” (Dillen 2024, 1), and “this quote comes from the same source” (2).
 
 To stop this behaviour, you can use:
@@ -173,3 +155,16 @@ To stop this behaviour, you can use:
 
 Which would output as:
 > This “is a quote” (Dillen 2024, 1), and “this quote comes from the same source” (Dillen 2024, 2).
+
+For an example of the default behaviour, see [line 58 in Neyt 2025](https://github.com/ESTS-Variants/variants_19/blob/5afae487204094a81d50ca957169371405dddb5c/essays/neyt.tex#L58), which outputs as:
+```
+counterpart, creative recurrence (92): a genetic approach 
+```
+in response to a similar reference in [line 56](https://github.com/ESTS-Variants/variants_19/blob/5afae487204094a81d50ca957169371405dddb5c/essays/neyt.tex#L56).
+
+For an example of the adjusted behaviour, see [line 83 in Johansson 2025](https://github.com/ESTS-Variants/variants_19/blob/5afae487204094a81d50ca957169371405dddb5c/essays/johansson.tex#L83), which outputs as:
+```
+dossier de pièces ordonnées et significatives” (de Biasi 2011, 69).
+```
+
+Here, repeating the full reference with `\mancite` is especially relevant, because the repeated reference is placed in a footnote, and therefore separated from the paragraph that has the full reference in it.
