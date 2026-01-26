@@ -157,13 +157,10 @@ Which would output as:
 > This “is a quote” (Dillen 2024, 1), and “this quote comes from the same source” (Dillen 2024, 2).
 
 For an example of the default behaviour, see [line 58 in Neyt 2025](https://github.com/ESTS-Variants/variants_19/blob/5afae487204094a81d50ca957169371405dddb5c/essays/neyt.tex#L58), which outputs as:
-```
-counterpart, creative recurrence (92): a genetic approach 
-```
+>counterpart, creative recurrence (92): a genetic approach 
 
 For an example of the adjusted behaviour, see [line 83 in Johansson 2025](https://github.com/ESTS-Variants/variants_19/blob/5afae487204094a81d50ca957169371405dddb5c/essays/johansson.tex#L83), which outputs as:
-```
-dossier de pièces ordonnées et significatives” (de Biasi 2011, 69).
-```
+>dossier de pièces ordonnées et significatives” (de Biasi 2011, 69).
+
 
 Here, repeating the full reference with `\mancite` is especially relevant, because the repeated reference is placed in a footnote, and therefore separated from the paragraph that has the full reference in it.
