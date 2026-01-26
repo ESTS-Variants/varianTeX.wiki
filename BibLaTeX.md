@@ -39,6 +39,27 @@ Wil output:
 `1974-75`
 
 ## Authors and Editors
+### Author names with complex (sur)names.
+To make sure that author names with surname prepositions sort correctly (and place the preposition in the right position in the reference), you can enclose the full surname (or first name where relevant) in extra `{`curly brackets`}`.
+
+For example: instead of `author = {de Biasi, Pierre-Marc}`, write: `author = {{de Biasi}, Pierre-Marc}`. See:
+
+```
+@article{biasi_what_1996,
+	title = {What is a Literary Draft? Toward a Functional Typology of Genetic Documentation},
+	doi = {10.2307/2930337},
+	shorttitle = {What is a Literary Draft?},
+	pages = {26--58},
+	volume = {89},
+	journaltitle = {Yale French Studies},
+	author = {{de Biasi}, Pierre-Marc},
+        translator = {Ingrid Wassenaar},
+	date = {1996},
+}
+```
+Will sort under `D` (rather than `B`). (From: [Frost 2025](https://github.com/ESTS-Variants/variants_19/blob/5afae487204094a81d50ca957169371405dddb5c/references/frost.bib#L307C1-L317C2))
+
+
 ### Referring to groups as authors or editors 
 
 To add a group of people to the `author` or `editor` field in a reference, you can treat the whole group as a ‘first name’ by surrounding it with additional `author = {{curly brackets}}`
