@@ -1,8 +1,5 @@
 # BibLaTeX
 
-> [!CAUTION]
-> This page is still a work in progress, with notes to self etc.
-
 > [!IMPORTANT]
 > From [varianTeX v3.0.0](https://github.com/ESTS-Variants/varianTeX/releases/tag/v3.0.0) onwards (and implemented in practice since [Variants 17-18](https://github.com/ESTS-Variants/variants_17-18), varianTeX no longer uses [BibTeX](https://bibtex.eu/) to format its references, but uses [BibLaTeX](https://tug.ctan.org/info/biblatex-cheatsheet/biblatex-cheatsheet.pdf) instead. 
 > Both formats are saved with the `.bib` extension, and are not necessarily mutually exclusive. 
