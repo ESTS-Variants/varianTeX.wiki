@@ -122,6 +122,56 @@ in \citetitle{breton_magnetic_2020} (1920).
 outputs as: 
 > in _The Magnetic Fields_ (1920).
 
+
+## Referencing online content
+### Referencing online journals, book chapters, etc.
+#### Referencing content _with_ a DOI
+#### Referencing content _without_ a DOI
+### Referencing websites
+#### When to add a webpage to the bibliography
+When authors reference a general website, a link to the homepage (in parenthesis in the text, or with more context in a footnote) suffices, and the web page does not need to be included in the references. For example, to refer to the Beckett Digital Manuscript Project in general (e.g. as an example of a Digital Scholarly Edition), it would be enough to just include the following in the text:
+
+```
+like, for example, the Beckett Digital Manuscript Project (\url{www.beckettarchive.org}). 
+```
+
+Conversely, when authors reference a specific web page, to describe its contents or layout, or quote from the web page in question, the reference needs to be included in the essay's bibliography (and hence: `.bib` file). In this case, we try to archive the web page using [the Wayback Machine](https://web.archive.org), and add the archive link and date to the reference (see below). If this fails (e.g. because the page keeps failing to archive), a URL and 'accessed on' date can suffice instead. 
+
+#### Archiving web pages with the Wayback Machine
+The easiest thing to do is to visit [the Wayback Machine](https://web.archive.org), enter the URL, and see if it has been archived recently. If it has, the application will show a calendar where you can hover over a highlighted date to reveal one or more timestamps. Click on a relevant time stamp, and it will load the archived page. 
+
+If the page has not yet been archived, or you suspect the latest archived version to be too old, it is also possible to archive the web page yourself. To do so, it's best to install an Internet Archive extension in your preferred web browser. Extensions for Chrome, Firefox, and Safari can be found [on the Wayback Machine homepage](https://web.archive.org). This extension should allow you to 'Save Page Now', display the 'calendar' of archived pages, etc.
+
+#### Adding the archived pages to the reference
+Once you arrive at the archived page in the Wayback Machine, you can add it to the .bib reference using the `addendum` field, using the following formula: 
+```
+url.      = {[BASEURL]},
+addendum  = {\href{[ARCHIVE-URL}{Archived using the Wayback Machine on [MONTH] [DAY], [YEAR]}},
+```
+Where: 
+- BASEURL = the regular URL used for visiting the web page
+- ARCHIVE-URL = the archived URL, usually starting with `https://web.archive.org/web/`. You can find this URL in the URL-field of your browser when you visit the archived page.
+
+For example: 
+```
+@Online{Mooney_2011_DIMEV3000,
+  date        = {2011/},
+  editor      = {Mooney, Linne R. and Mosser, Daniel W. and Solopova, Elizabeth and others},
+  title       = {{DIMEV} 3000},
+  url         = {https://www.dimev.net/record.php?recID=3000},
+  titleaddon  = {The {DIMEV}: An Open-Access, Digital Edition of the \emph{Index of Middle English Verse}},
+  addendum  = {\href{https://web.archive.org/web/20210515195925/https://www.dimev.net/record.php?recID=3000}{Archived using the Wayback Machine on August 23, 2025}},
+}
+```
+
+Will output the reference:
+> Mooney, Linne R., Daniel W. Mosser, Elizabeth Solopova, et al., eds. 2011b–. “DIMEV 3000.” The DIMEV: An Open-Access, Digital Edition of the Index of Middle English Verse. [Archived using the Wayback Machine on August 23, 2025.](https://web.archive.org/web/20210515195925/https://www.dimev.net/record.php?recID=3000)[https://www.dimev.net/record.php?recID=3000.](https://www.dimev.net/record.php?recID=3000)
+
+(From: [Sargent 2025](https://github.com/ESTS-Variants/variants_19/blob/5afae487204094a81d50ca957169371405dddb5c/references/sargent.bib#L613-L620))
+
+> [!NOTE]
+> This makes it 
+
 ## Known problems with fixes
 ### Use of the word ‘and’ in BibLaTeX tags
 > [!CAUTION]
