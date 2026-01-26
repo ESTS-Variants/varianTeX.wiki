@@ -95,7 +95,7 @@ While `\citedate{jarry_oeuvres_1972)` will output:
 > (1972–88)
 
 
-## `\citetitle{}`
+### Generate titles with `\citetitle{}`
 You can generate a source's title through `\citetitle{}`. For example, in [Frost 2025]https://github.com/ESTS-Variants/variants_19/blob/5afae487204094a81d50ca957169371405dddb5c/essays/frost.tex#L788(): 
 ```
 in \citetitle{breton_magnetic_2020} (1920).
