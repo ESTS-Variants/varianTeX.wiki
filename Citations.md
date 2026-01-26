@@ -146,13 +146,21 @@ This will preserve all of the regular block quote formatting, while preventing t
 
 For example, the default behaviour is as follows. This next LaTeX 
 ```
-Van Hulle wishes to introduce ``a principle of concurrent writing or \emph{creative concurrence} in genetic criticism, which implies
-reconstructing the everyday reality of how a work, in all its draft versions, interacted with the other works that populated the author's writing desk at any given moment'' \parencite[113]{van_hulle_genetic_2022}. Moreover, creative concurrence cannot be studied without its diachronic counterpart, \emph{creative recurrence} \parencite[92]{van_hulle_genetic_2022}
+Van Hulle wishes to introduce ``a principle of concurrent writing or \emph{creative concurrence} 
+in genetic criticism, which implies reconstructing the everyday reality of how a work, in all 
+its draft versions, interacted with the other works that populated the author's writing desk at 
+any given moment'' \parencite[113]{van_hulle_genetic_2022}. Moreover, creative concurrence cannot 
+be studied without its diachronic counterpart, \emph{creative recurrence} 
+\parencite[92]{van_hulle_genetic_2022}
 ```
 
 Becomes:
 ```
-Van Hulle wishes to introduce “a principle of concurrent writing or creative concurrence in genetic criticism, which implies reconstructing the everyday reality of how a work, in all its draft versions, interacted with the other works that populated the author’s writing desk at any given moment” (Van Hulle 2022, 113). Moreover, creative concurrence cannot be studied without its diachronic counterpart, creative recurrence (92)
+Van Hulle wishes to introduce “a principle of concurrent writing or creative concurrence in 
+genetic criticism, which implies reconstructing the everyday reality of how a work, in all 
+its draft versions, interacted with the other works that populated the author’s writing desk 
+at any given moment” (Van Hulle 2022, 113). Moreover, creative concurrence cannot be studied 
+without its diachronic counterpart, creative recurrence (92)
 ```
 
 `This ``is a quote’’ \parencite[1]{dillen_variantex_2024}, and ``this quote comes from the same source'' \parencite[2]{dillen_variantex_2024}.`
