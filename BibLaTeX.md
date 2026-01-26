@@ -117,27 +117,3 @@ For next time: look into using `\cite*` instead. Read somewhere that that might 
 > When `publisher = {}` contains `and`, this is changed into a `/`. 
 > For example: `publisher = {Chapman and Hall}` becomes: `Chapman / Hall` in the Bibliography. 
 > This can be fixed by surrounding the `and` with `{curly brackets}`, like so: `publisher = {Chapman {and} Hall}` 
-
-### Missing information in parenthesised reference because of repeated information
-
-> [!CAUTION]
-> Sometimes, BibLaTeX automatically skips `author-date` (e.g. only printing the page number) because it comes from the same source as the previous reference. 
-> This is great when both references are close together, but sometimes they are further apart (perhaps even belonging to a previous section). 
-> This can be fixed by using the `\mancite` command. 
-
-For example, the default behaviour is as follows: 
-`This ``is a quote’’ \parencite[1]{dillen_variantex_2024}, and ``this quote comes from the same source'' \parencite[2]{dillen_variantex_2024}.`
-
-Which would output as:
-> This “is a quote” (Dillen 2024, 1), and “this quote comes from the same source” (2).
-
-To stop this behaviour, you can use:
-`This ``is a quote’’ \parencite[1]{dillen_variantex_2024}, and ``this quote comes from the same source'' \mancite\parencite[2]{dillen_variantex_2024}.`
-
-Which would output as:
-> This “is a quote” (Dillen 2024, 1), and “this quote comes from the same source” (Dillen 2024, 2).
-
-
-
-
-#service/journals/variants/docs/pipeline/citations/BibLaTeX
