@@ -45,7 +45,7 @@ For example, the following command outputs: `(qtd. in Van Hulle 2019, 15)`:
 (Simplified version of a case taken from [Beloborodova and Van Hulle 2024](https://github.com/ESTS-Variants/variants_17-18/blob/7048c1385451fbd200dbf2afaa9babe779ee874b/essays/introduction.tex#L223-L224))
 
 #### Referencing multiple works in a single parenthesis
-It is also possible **to reference multiple works** in the same parenthesis. 
+It is also possible to reference multiple works in the same parenthesis. 
 
 For example, the following command outputs: `(Hayes 1996; Van Waes 2003)`:
 
@@ -58,7 +58,7 @@ For example, the following command outputs: `(Hayes 1996; Van Waes 2003)`:
 For a quick reference of all the commands we would be able to use, see [the BibLaTeX Cheat Sheet](https://tug.ctan.org/info/biblatex-cheatsheet/biblatex-cheatsheet.pdf). 
 
 ### When and how to use `\parencites{}` (plural!) 
-It is possible to reference **multiple works that each require their own page numbers** (or other pre- or post-notes). To do so, we use `\parencites{}`, which basically chains the contents of multiple `\parencite` commands together.
+It is possible to reference multiple works that each require their own page numbers (or other pre- or post-notes). To do so, we use `\parencites{}`, which basically chains the contents of multiple `\parencite` commands together.
 
 For example, the following command outputs: `(see e.g., Creasy 2017, 563; Mackinnon 2020; McRae 2016, 59)`
 
