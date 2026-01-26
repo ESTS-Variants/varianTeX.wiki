@@ -220,6 +220,29 @@ Will output the reference:
 > [!NOTE]
 > By archiving the web page and recording the archival date, readers can always return to the web page in its current state (or, at least: as much as the Wayback Machine was able to archive), even if that page is updated or changed in any way, or even removed from the internet. This is a much more future-proof way of making the referenced content available for validating in the long term. Note also that doing so effectively makes the `urldate` field redundant, and no longer needs to be recorded in the reference.
 
+## Referencing (BA, MA, PhD) theses
+To specify the type of thesis that is referenced, the values in the `@thesis` `type` field follows a controlled vocabulary. Specifically:
+- `type = bathesis`
+- `type = mathesis`
+- `type = phdthesis`
+
+Please use this controlled vocabulary, because it is what generates the thesis type text in the full reference in the bibliography. For example: 
+
+```
+@thesis{pustarfi_reflection_2018,
+	title = {A Reflection of Desire: The Collaborative Relationship of Marcel Moore and Claude Cahun},
+	institution = {University of Arizona},
+	type = {mathesis},
+	author = {Pustarfi, Erin},
+	date = {2018},
+}
+```
+
+Will output: 
+> Pustarfi, Erin. 2018. “A Reflection of Desire: The Collaborative Relationship of Marcel Moore and Claude Cahun.” Master’s thesis, University of Arizona.
+
+(From: [Frost 2025](https://github.com/ESTS-Variants/variants_19/blob/5afae487204094a81d50ca957169371405dddb5c/references/frost.bib#L42-L48))
+
 ## Known problems with fixes
 ### Use of the word ‘and’ in BibLaTeX tags
 > [!CAUTION]
