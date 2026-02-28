@@ -41,13 +41,15 @@ To type an em-dash:
 varianTeX uses [`\usepackage{poliglossia}`](https://github.com/ESTS-Variants/varianTeX/blob/4ac07314a5201c04318ceabc8f88cef42f398003/variantex.sty#L62) to enable multi-language support. While its default language is English, [this can be changed](https://github.com/ESTS-Variants/varianTeX/blob/4ac07314a5201c04318ceabc8f88cef42f398003/variantex.sty#L64)). Other languages than the default language need to be declared in [the style file](https://github.com/ESTS-Variants/varianTeX/blob/4ac07314a5201c04318ceabc8f88cef42f398003/variantex.sty#L62), using the`\setotherlanguages{}` command. Once this has been achieved, text written in any of the declared non-default languages can be marked as such by using `\textLANGUAGE{}` (where `LANGUAGE` is replaced by the name of the language).
 
 For example, in V19, `italian` and `russian` were declared as other languages:
+
 ```
 \setotherlanguages{italian, russian}
 ```
 
 Which enables us to mark relevant text as Italian with `\textitalian{}`:
 
-```particularly in \textitalian{\emph{{[}Il ballo delle Baccanti I{]}} ``così la [danza] insegnarono le Grazie a
+```
+particularly in \textitalian{\emph{{[}Il ballo delle Baccanti I{]}} ``così la [danza] insegnarono le Grazie a
 Proserpina Euridice e Galatea''} {[}so the Graces taught Pro\-serpina, Euridice and Galatea to dance{]}
 ```
 
