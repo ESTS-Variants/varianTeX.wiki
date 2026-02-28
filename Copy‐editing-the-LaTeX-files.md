@@ -34,6 +34,31 @@ To type an em-dash:
 - on MacOS, press: `Option`+`Shift`+`-`
 - on Windows, use an [Alt Code](https://en.wikipedia.org/wiki/Alt_code): `Alt`+`0151`
 
+## Multilingual support
+> [!TIP]
+> It is useful to mark other-language text as such, for automatic lay-outing purposes. Since syllabification rules are langauge-dependent, marking other-language text as such in your `.tex` files will make sure that LaTeX automatically hyphenates words correctly at the end of the line where necessary, regardless of the language they were written in.
+
+varianTeX uses [`\usepackage{poliglossia}`](https://github.com/ESTS-Variants/varianTeX/blob/4ac07314a5201c04318ceabc8f88cef42f398003/variantex.sty#L62) to enable multi-language support. While its default language is English, [this can be changed](https://github.com/ESTS-Variants/varianTeX/blob/4ac07314a5201c04318ceabc8f88cef42f398003/variantex.sty#L64)). Other languages than the default language need to be declared in [the style file](https://github.com/ESTS-Variants/varianTeX/blob/4ac07314a5201c04318ceabc8f88cef42f398003/variantex.sty#L62), using the`\setotherlanguages{}` command. Once this has been achieved, text written in any of the declared non-default languages can be marked as such by using `\textLANGUAGE{}` (where `LANGUAGE` is replaced by the name of the language).
+
+For example, in V19, `italian` and `russian` were declared as other languages:
+```
+\setotherlanguages{italian, russian}
+```
+
+Which enables us to mark relevant text as Italian with `\textitalian{}`:
+
+```particularly in \textitalian{\emph{{[}Il ballo delle Baccanti I{]}} ``così la [danza] insegnarono le Grazie a
+Proserpina Euridice e Galatea''} {[}so the Graces taught Pro\-serpina, Euridice and Galatea to dance{]}
+```
+(From: [Vagata 2025](https://github.com/ESTS-Variants/variants_19/blob/5afae487204094a81d50ca957169371405dddb5c/essays/vagata.tex#L1068C17-L1071C54))
+
+### To use languages with other scripts
+
+For texts that use languages written in different scripts, extra steps need to be taken in order for LaTeX to be able to access the right fonts for the characters used. varianTeX already has some fonts set up [in the style file](https://github.com/ESTS-Variants/varianTeX/blob/4ac07314a5201c04318ceabc8f88cef42f398003/variantex.sty#L75C1-L78C78) that would just need to be uncommented to allow you to use `\textarabic{}`, `\textcyrillic{}`, and `\texthindi{}` respectively. More scripts may be added later as use cases arise. 
+
+> [!WARNING}
+> Overleaf will flag that BibLaTeX does not support these languages and will report a 'warning' when they are used. That is why they are commented out of the style file by default. While I have not yet found a way to resolve this issue, so far the warning seems inconsequential, and can be ignored.
+
 ## Some useful text formatting commands
 
 - `\sout{}` renders text as <del>struck out</del>. Peer reviewed full papers in _Variants_ start with a few words in small caps.
