@@ -59,7 +59,7 @@ Proserpina Euridice e Galatea''} {[}so the Graces taught Pro\-serpina, Euridice 
 
 For texts that use languages written in different scripts, extra steps need to be taken in order for LaTeX to be able to access the right fonts for the characters used. varianTeX already has some fonts set up [in the style file](https://github.com/ESTS-Variants/varianTeX/blob/4ac07314a5201c04318ceabc8f88cef42f398003/variantex.sty#L75C1-L78C78) that would just need to be uncommented to allow you to use `\textarabic{}`, `\textcyrillic{}`, and `\texthindi{}` respectively. More scripts may be added later as use cases arise. 
 
-> [!WARNING}
+> [!WARNING]
 > Overleaf will flag that BibLaTeX does not support these languages and will report a 'warning' when they are used. That is why they are commented out of the style file by default. While I have not yet found a way to resolve this issue, so far the warning seems inconsequential, and can be ignored.
 
 ## Some useful text formatting commands
