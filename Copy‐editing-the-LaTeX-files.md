@@ -50,6 +50,7 @@ Which enables us to mark relevant text as Italian with `\textitalian{}`:
 ```particularly in \textitalian{\emph{{[}Il ballo delle Baccanti I{]}} ``così la [danza] insegnarono le Grazie a
 Proserpina Euridice e Galatea''} {[}so the Graces taught Pro\-serpina, Euridice and Galatea to dance{]}
 ```
+
 (From: [Vagata 2025](https://github.com/ESTS-Variants/variants_19/blob/5afae487204094a81d50ca957169371405dddb5c/essays/vagata.tex#L1068C17-L1071C54))
 
 ### To use languages with other scripts
