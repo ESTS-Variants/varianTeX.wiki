@@ -243,6 +243,15 @@ Will output:
 
 (From: [Frost 2025](https://github.com/ESTS-Variants/variants_19/blob/5afae487204094a81d50ca957169371405dddb5c/references/frost.bib#L42-L48))
 
+## Deleting irrelevant fields
+The following fields should be deleted from the `.bib` files, because they do not add anything to the bibliography, or worse: provide unwanted reference content.
+
+```
+abstract = {},
+isbn = {},
+issn = {},
+```
+
 ## Known problems with fixes
 ### Use of the word ‘and’ in BibLaTeX tags
 > [!CAUTION]
