@@ -194,7 +194,7 @@ If the page has not yet been archived, or you suspect the latest archived versio
 Once you arrive at the archived page in the Wayback Machine, you can add it to the .bib reference using the `addendum` field, using the following formula: 
 ```
 url      = {[BASEURL]},
-addendum  = {\href{[ARCHIVE-URL}{Archived using the Wayback Machine on [MONTH] [DAY], [YEAR]}},
+addendum  = {\href{[ARCHIVE-URL]}{Archived using the Wayback Machine on [MONTH] [DAY], [YEAR]}},
 ```
 Where: 
 - BASEURL = the regular URL used for visiting the web page
