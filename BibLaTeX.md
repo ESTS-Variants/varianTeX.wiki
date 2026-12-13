@@ -38,6 +38,9 @@ For example:
 Wil output:
 `1974-75`
 
+> [!NOTE]
+> This only works when the bibliography includes the date range `date` field; it *does not work* if the date (range) is recorded in the deprecated `year` field. In most cases, when the is date range is not properly visualised, `year` still needs to be changed into `date`. Also note that, similarly, `\citeyear{}` will not work correctly with a date range (instead only rendering the startyear), and should be replaced by `citrate{}` to render the correct range.
+
 ## Authors and Editors
 ### Author names with complex (sur)names.
 To make sure that author names with surname prepositions sort correctly (and place the preposition in the right position in the reference), you can enclose the full surname (or first name where relevant) in extra `{`curly brackets`}`.
